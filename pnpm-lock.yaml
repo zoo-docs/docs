@@ -13,22 +13,22 @@ importers:
         version: 0.5.27
       '@hanzo/docs':
         specifier: ^17.0.4
-        version: 17.0.4(670789166b83a5cba4205381e81643b8)
+        version: 17.0.4(1e95e084a0ad774b15d144049922f285)
       '@hanzo/docs-core':
         specifier: ^17.0.1
         version: 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
       '@hanzo/docs-mdx':
-        specifier: ^15.0.10
-        version: 15.0.10(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@types/mdast@4.0.4)(@types/mdx@2.0.13)(@types/react@19.2.7)(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(vite@7.3.6(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.50.0)(yaml@2.8.2))
+        specifier: 14.2.8
+        version: 14.2.8(972f719957362a47d894809b8a84eafd)
       '@hanzo/docs-ui':
         specifier: ^17.0.5
-        version: 17.0.5(3d5fe660e449d2e57e9888af1eb44cce)
+        version: 17.0.5(a281781df37a1d9e047a26d7b08ae04f)
       '@hanzo/gui':
-        specifier: ^8.3.1
-        version: 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+        specifier: 8.1.1
+        version: 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
       '@hanzo/ui':
-        specifier: ^8.27.7
-        version: 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
+        specifier: 8.0.111
+        version: 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
       '@hanzogui/lucide-icons-2':
         specifier: ^8.1.1
         version: 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
@@ -76,8 +76,8 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3
       typescript:
-        specifier: 7.0.2
-        version: 7.0.2
+        specifier: ^5.9.3
+        version: 5.9.3
 
 packages:
 
@@ -948,8 +948,8 @@ packages:
       prettier:
         optional: true
 
-  '@hanzo/appearance@0.2.2':
-    resolution: {integrity: sha512-HsH2wT82EbjHF1zY/TWubUQv7N5tBolVyBtXuQD8I+3E7xQ+Qoy7u79Xz1lw0EVkBESM2dr6VMaPWWThnytzZg==}
+  '@hanzo/appearance@0.1.6':
+    resolution: {integrity: sha512-JXsH0SHO5F+gd7grLxstGcFCt5M4n1JoGU/JWotaf+eFaSW+TeUHHDSdTRc9tR5Eo/EG79riaKuht6yyPXKETw==}
     peerDependencies:
       react: '>=19'
 
@@ -967,10 +967,6 @@ packages:
     peerDependencies:
       '@hanzo/gui': '>=7.2.2'
       react: '>=19'
-
-  '@hanzo/design@0.5.24':
-    resolution: {integrity: sha512-eXoD1Q3giJ3TEx2+rtCub/xZX5j4AflWixt3TXsf3dcYrWuChxSVhzRQdDWyibXzPPtn+msCtLX11IvvcHHUzw==}
-    hasBin: true
 
   '@hanzo/design@0.5.27':
     resolution: {integrity: sha512-eDDccFVZyoJB+dB9EAnbjVIucHtlLZmEapgSYQnhBrUsIxMrhh3j5RYTsYxaFljYya3EqthPSF0YuQtKeV6o3Q==}
@@ -1160,37 +1156,6 @@ packages:
       next:
         optional: true
       react:
-        optional: true
-      vite:
-        optional: true
-
-  '@hanzo/docs-mdx@15.0.10':
-    resolution: {integrity: sha512-Z3Hclb4FCD0Ubyajz99DmFEtd3WaY/A36ry9b0kF8WDSKbGjpMtZWTZ9rLKIHQlSXn4zN7rdR5Q+MI7HhNXEYA==}
-    hasBin: true
-    peerDependencies:
-      '@hanzo/docs-core': ^16.7.0
-      '@types/mdast': '*'
-      '@types/mdx': '*'
-      '@types/react': '*'
-      mdast-util-directive: '*'
-      next: ^15.3.0 || ^16.0.0
-      react: ^19.2.0
-      rolldown: '*'
-      vite: 7.x.x || 8.x.x
-    peerDependenciesMeta:
-      '@types/mdast':
-        optional: true
-      '@types/mdx':
-        optional: true
-      '@types/react':
-        optional: true
-      mdast-util-directive:
-        optional: true
-      next:
-        optional: true
-      react:
-        optional: true
-      rolldown:
         optional: true
       vite:
         optional: true
@@ -1393,16 +1358,11 @@ packages:
   '@hanzo/events@0.2.2':
     resolution: {integrity: sha512-jF800OFibLfnuEqMJUpTyLIs4fmezzXFKGGUPAHjK40FrTWsiAb4j3j1N5sbqBLAv5Ty7FA56dOo67Y+kUSqyA==}
 
-  '@hanzo/font@1.9.2':
-    resolution: {integrity: sha512-CXKXhfRgAj9SnhRJtraS6jEToGz74hbrMSJm85Kp8y6uN64zOH+IvohpWT/Surh9Qn1KWIGXsIx216JMa++X6A==}
-    peerDependencies:
-      next: '>=13.2.0'
-
-  '@hanzo/gui@8.3.5':
-    resolution: {integrity: sha512-3tJVSvXT1GNn208HW0h4C+f72q3HHlXx4UBqU/ZUyuuyC2BwbnOkjMCrH91DrW2KN8r0AdOdXS9ucGRCHq9I6w==}
+  '@hanzo/gui@8.1.1':
+    resolution: {integrity: sha512-ZZ9h2B8DonQVjefVXxekd1rZ+Gftp5ZLhrf8DWf7/E+hVbwzTpwdumcAWPepovV4C1GodiER15x8F7Z8/JLxnw==}
     hasBin: true
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzo/logo@1.0.26':
     resolution: {integrity: sha512-acPRsdTD/pfsDLUias989cDZCCg4Q9rCCrlOWVqlAzcN7xyoi3Vl4DjM7Z+feOL5SDPxWY1M0hJn9B1xqGjK4g==}
@@ -1449,26 +1409,26 @@ packages:
       react:
         optional: true
 
-  '@hanzo/ui@8.27.15':
-    resolution: {integrity: sha512-ml2tilJ5B0AM/bP+2K/4W3+zu2hAAscpG8ZdlJ8iehMAu15aO1cvvB8+pU6e5Lqx/WF0Rsskyye+Xog8o+qv7Q==}
+  '@hanzo/ui@8.0.111':
+    resolution: {integrity: sha512-JndhoAdDitHDwlt1XekZCej8e4QjOPdpy5PYI5HN7Oem9AnnqudHfU04eXNaFo6Ysos0bXp9+IvCzx2aUcNJQw==}
     peerDependencies:
-      '@hanzo/canvas': '>=0.2.3'
-      '@hanzo/cd': '>=0.1.2'
-      '@hanzo/dashboard': '>=0.2.0'
-      '@hanzo/data': '>=1.2.4'
-      '@hanzo/gui': ^8.3.5
-      '@hanzo/usage': '>=0.1.13'
-      '@hanzogui/animations-css': ^8.3.5
-      '@hanzogui/config': ^8.3.5
-      '@hanzogui/lucide-icons-2': ^8.3.5
-      '@hanzogui/next-theme': ^8.3.5
-      '@hanzogui/telemetry': ^8.3.5
-      '@hanzogui/toast': ^8.3.5
-      next: '>=16.3.3'
-      next-themes: '>=0'
-      react: '>=19.2.8'
-      react-dom: '>=19.2.8'
-      react-hook-form: '>=7'
+      '@hanzo/canvas': '>=0.1.0'
+      '@hanzo/cd': '>=0.1.0'
+      '@hanzo/dashboard': '>=0.1.0'
+      '@hanzo/data': '>=1.2.3'
+      '@hanzo/gui': '>=8.1.0'
+      '@hanzo/usage': '>=0.1.0'
+      '@hanzogui/animations-css': '>=8.1.0'
+      '@hanzogui/config': '>=8.1.0'
+      '@hanzogui/lucide-icons-2': '>=8.1.0'
+      '@hanzogui/next-theme': '>=8.1.0'
+      '@hanzogui/telemetry': '>=8.1.0'
+      '@hanzogui/toast': '>=8.1.0'
+      next: '>=14'
+      next-themes: '>=0.2.1'
+      react: '>=19'
+      react-dom: '>=19'
+      react-native-web: '>=0.21'
     peerDependenciesMeta:
       '@hanzo/canvas':
         optional: true
@@ -1484,21 +1444,23 @@ packages:
         optional: true
       next-themes:
         optional: true
+      react-native-web:
+        optional: true
 
-  '@hanzogui/accordion@8.3.5':
-    resolution: {integrity: sha512-w1m3dGC8TYG9Nrile3ltON1smpa1B1MAB7aQY+UlX93OtMOl6BvaDXzK6VfFqvV7P+6qGfMqZOkvujCAomvREA==}
+  '@hanzogui/accordion@8.1.1':
+    resolution: {integrity: sha512-rV2xco/OPfOxbCl+lB+x1wEn7Qbw71nkJb03ieBldscBLGupJtyCWI2smrL0wSJehpUn95I4x+Y5blOo1X3Ccg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/adapt@8.3.5':
-    resolution: {integrity: sha512-0yUllDHMGgz9bA1bD2mC4xS5CCjvEsFPtwffrVXAc90wXF8oTcjGm7+eDldm/vS8dVenPvfpLPnVNmyP0gFKMg==}
+  '@hanzogui/adapt@8.1.1':
+    resolution: {integrity: sha512-jMa8szJuUcKlOXXEVS/1NYFcYGJzjxlmgbQd0ParYKzKyRlDrt25BSntq3Ip5ebw8Q3hp19eQGApEg+H0ITuvw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/alert-dialog@8.3.5':
-    resolution: {integrity: sha512-OE1cEaguQQDL1h0C2D/gDl7IOaUAoToNcGiACU97WpaGPwCu7PvF552td43Ad93dWiPCm1iI/KL5PH5UHODSpQ==}
+  '@hanzogui/alert-dialog@8.1.1':
+    resolution: {integrity: sha512-SejVyyrsuuSZR3eeIoIeuAuBhsJXagJpifi4hrbRO9Jx9vxxi8Z9z+rqF/Z+/p5n10saqEcn5lV3Zdm4c+UTmg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/animate-presence@8.1.1':
     resolution: {integrity: sha512-zGAc+wC+xFvxbqCD2GPvzEJtz5aSvQiG715Xt89/DnFssPEgUE5yuw3JlW/sR7uGFQl6BCPTLW+UbkaYSFw7WQ==}
@@ -1510,10 +1472,10 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/animate@8.3.5':
-    resolution: {integrity: sha512-a9uSU7j1XmTw8Qs4GDkK9hYDKZIEc+MFRa/L00puwOKdAcHwO4ns36C/buPbvFXfn6gTTBZGjQyB2gmNlolfKQ==}
+  '@hanzogui/animate@8.1.1':
+    resolution: {integrity: sha512-uUEqMtv4pxJ7BUiPpctD+x2FuPskHPRnjAqwfxtOeA6xc4Qs32WDuZ4qn2DfKu4N+rPjYX3mBDFH45bAcR9r7Q==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/animation-helpers@8.1.1':
     resolution: {integrity: sha512-2SNY1fpWqRcnBeF3euX9SBUZmpZ2uOwfC6CzTEqmCpPRS5ktFUeXTZ8fdEALYrT7X46g7ybBPg5rmeRiPdlppg==}
@@ -1543,46 +1505,41 @@ packages:
     peerDependencies:
       react: '>=19'
 
-  '@hanzogui/animations-react-native@8.3.5':
-    resolution: {integrity: sha512-7OFuflHihMsFg55VL2rfBmu4rGphqpc+H06QPM115nFTZWZdW9nNYjOfO9ljhWtAYp9nPKzYkPHN4vle7X1hYQ==}
-    peerDependencies:
-      react: '>=19.2.8'
-
   '@hanzogui/animations-reanimated@8.1.1':
     resolution: {integrity: sha512-GUuvnemREXwGUciOe9l4cWbrtaWQZHzVl2Jm3BOcDolgtvf8w/BfhUYOCaz8CXL7FDUSrtjZexoJiLKV9CRfIg==}
     peerDependencies:
       react: '>=19'
       react-native-reanimated: '>=3.0.0'
 
-  '@hanzogui/avatar@8.3.5':
-    resolution: {integrity: sha512-VvJPr/LCSVfAzYB2HTMPainxPLsf3a05HGDq15Fri6Now6t3Z0Gslrsj6cHunROY9nK3GFakvFCiSFlBHcXBMg==}
+  '@hanzogui/avatar@8.1.1':
+    resolution: {integrity: sha512-W0O55k/V0PCzyjaZW3CKWLYtEUULoYVx950ZzMKOdFK1MT8nkLrpvIGeNjjpfL223pTvtNHqOI5GZdsQx963vQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/button@8.3.5':
-    resolution: {integrity: sha512-8Jr/BOwCgWznJhWOLJNOJk3edRP8UYkpLvwvDwKRjuSz3UhTQWp8woBJfG+BZ2LgJxvEOKy5VXKmCVpMO0dCUg==}
+  '@hanzogui/button@8.1.1':
+    resolution: {integrity: sha512-cTZtC9c5Dtjyk13BCSpUKvZyQE/Uqjrydy4i1sonft2/3XDidZRMZJrGKVo30hz1nAVmbZC6F1d8J6muramNXA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/card@8.3.5':
-    resolution: {integrity: sha512-/RwdH0YkNIivaDO0Ep0LsZZsbN+YwVmuqCdYSpydYL5aLT72e/94b3fKNVcaWv5O1ewGNtFqrfPDu/v2RAvJxA==}
+  '@hanzogui/card@8.1.1':
+    resolution: {integrity: sha512-cfddJXW59rIPRzdproOGg/vQ17vKvvGXOQeJH6k4KDPQ/yIu6K4AP0Z3C7HVRQ7QRlJ817/BHznj+WO/5cOTCw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/checkbox-headless@8.3.5':
-    resolution: {integrity: sha512-xJi04Y+t3rTWAspaoFLvNSSqeYaR7YtQoCLdwErE6q5DBb+5gv0jZS4n6LOIY+hcESBOl4tBm4TpaBVjsUj9lg==}
+  '@hanzogui/checkbox-headless@8.1.1':
+    resolution: {integrity: sha512-nGi8WzoacjA/9ZkcBhO+U0tTEe1f0LRbwqnSrHq/cDKp+W65Z6nGvNEuLN2HWYigIRT1xiT5zd6nRnVU4Tr7Bw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/checkbox@8.3.5':
-    resolution: {integrity: sha512-/zO8lyrEnmMfzspbLD5mf8TIdrwappy6MBIpVd6RtJtx37qnTsr97S2b8Q7Vm47oXAGbG3Ov8Bi/xKjRqvUirQ==}
+  '@hanzogui/checkbox@8.1.1':
+    resolution: {integrity: sha512-EThu4dVJ3mpMI7I+KnrZMt8DlTjyv7zhK7QNvR4OLR6edcsLpFPY3Hup91Wq3JU6JSQxLg+xrNiEKLfke2ovgw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/collapsible@8.3.5':
-    resolution: {integrity: sha512-ldftocCoSzdr7Y/oM/6zPy3FpBqmWxoM+XuZbRitTzAxdt7qBhR37OLfQN6DFVfEQmX/7NvxSgcV0WKaj6XRfQ==}
+  '@hanzogui/collapsible@8.1.1':
+    resolution: {integrity: sha512-iEV6lFhPfkcZJ4sfVnYGCkG/rL1HKSotVcrwW+7d+k89RvasvGHvYNtDhH+n0ngnq+ykhY+xmceha2mpgGtjRw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/collection@8.1.1':
     resolution: {integrity: sha512-PPRNUWsR+yosvoIpC97COAHqYfIMInEj0cQEQVmquUfWDTrWrHllIfHOWZCjwvuUDtjS+o4SpL3MJ+5gNndABw==}
@@ -1617,8 +1574,8 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/config-default@8.3.5':
-    resolution: {integrity: sha512-B0E0HZY5PlitmULlHGJhxEhEj6aaELKEzWlMl9PXbTDJOEotJ66nigK9O7fQQOvd0QeyaGiFfO/7jDAEn1p9Hg==}
+  '@hanzogui/config-default@8.1.1':
+    resolution: {integrity: sha512-fUQdGdqmeHzw2TgKjrdnCHp998NBZYH3uhe1/yUDFOQlcX7w7DZRw7gvFcE9BUZXwoFOmXlwuQzVG013fdC9YA==}
 
   '@hanzogui/config@8.1.1':
     resolution: {integrity: sha512-/nYN2GcoNl+o9TUpRNb0r7bu5zCyiFmE9f7t9mLVTxJ3U3fOmr7023q6cPbUyt6vBUe4DZqTBMlnStgcwgqhBw==}
@@ -1638,10 +1595,10 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/context-menu@8.3.5':
-    resolution: {integrity: sha512-d8uxSO5AGuqDxrs1syoAqAb9YF31NAGryyLj8eL8m5ekSDm+MqrcE2BCXi9FKuk1P/RCJzZIAqxxKMZRQZ8peA==}
+  '@hanzogui/context-menu@8.1.1':
+    resolution: {integrity: sha512-Ncu/S+2aSO8GT5guT9GpzQ++SySZs3m4W64aOH/HZIFRX7aIbcvJ/3KtBAsGIUjQbfNU5B/+5VVE9LG7BX4SAw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/core@8.1.1':
     resolution: {integrity: sha512-cC25/cSpDExXQNe1hodhVqPlkmwsBNgcQGaL6P0lXCKssS+z7K7wdb8F1KGl7k9G3KZraMQHuEReQW7HrBxEuQ==}
@@ -1663,10 +1620,10 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/create-menu@8.3.5':
-    resolution: {integrity: sha512-oBpZCK6CYNLm/MookcRLsoOGLSKnYCTk0TdaghDHLPjEf0/LN0jpPkWcYGh81w7rf+l/uAJawaLRfp/XvIh+uQ==}
+  '@hanzogui/create-menu@8.1.1':
+    resolution: {integrity: sha512-2Exu5LfdF0LlucF1tToGYP/norTm6SoCMzHDK0P29eFwf+Weplk+Pje98YCINDj9aL/yNi3D3nXOp8LayOzNhA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/create-theme@8.1.1':
     resolution: {integrity: sha512-tjpepriwWmHG2QEMR9wsYYb7NjBLVJdsH78m9trfiFrDqvO3PjCo/tzUqLZco+bi8cDs5oB3ocqRprUKbqW1Zw==}
@@ -1677,10 +1634,10 @@ packages:
   '@hanzogui/cubic-bezier-animator@8.3.5':
     resolution: {integrity: sha512-tC3Y52ROyEIZjyET3hHiZpVR5arbv80fw3oxuDO/Qfc13W4F8Ovt0OW9WbfHcPfDWcVMGXpo6M8MLZm7pKioTQ==}
 
-  '@hanzogui/dialog@8.3.5':
-    resolution: {integrity: sha512-UV0j0wFcK8riAmzLO/Lj2pgJpPTe+sGa82ul5M5QPPWIWyEZGmPWEmT5/g1wUdbgM/1ldid/1gyxydmtLWIRww==}
+  '@hanzogui/dialog@8.1.1':
+    resolution: {integrity: sha512-qvUNR53lM/hqAtGQBSSBsNEqptCLWkSKRUEP1NPTAuNR+Mag0W6k+j0Axp4qRq/7aPCSvKQJQq+AYaDpjUcEqw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/dismissable@8.1.1':
     resolution: {integrity: sha512-HA23VO4tPsEPVmfutB1sti1hpQqmA8RfcjIYdHENTA9k/q8fJQFNsTsaeBWFRCrKuV3poJRudTvanoJDZJkyLg==}
@@ -1694,38 +1651,38 @@ packages:
       react: '>=19.2.8'
       react-dom: '>=19.2.8'
 
-  '@hanzogui/element@8.3.5':
-    resolution: {integrity: sha512-ERfIVyrfieztVHZ1Xd5pYUndhrk54ERKEZQIxjVXK4cjF+iZ5UoyUxXRL2YqvIPNs0CDrG4Gxs7JO/MSj0X6RQ==}
+  '@hanzogui/element@8.1.1':
+    resolution: {integrity: sha512-MPbEABHm4uQ4LSe4Pxtp/a20WOduMFpcV8s1VLGQQ/DaVDi/+jUkXJUxGTBW1XZ9RMb7c5Xla/Is6CoWMH25Dw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '*'
 
-  '@hanzogui/elements@8.3.5':
-    resolution: {integrity: sha512-utBmTIcWgTvzLoDTkDjvt20fW+Nedcnj1DNleEcm7zhW47VE+s+eotYtFga6+Hx43f1TGukhIXbmg7EZuF57vQ==}
+  '@hanzogui/elements@8.1.1':
+    resolution: {integrity: sha512-GhMEmvshWvbgP4oAFZwTgBDX+m0QXZd3rAYl+sE8oZOHDBwvoEpWCMnG+nucEDy6v+AjAZTr8q0w2IiEBYWRAQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/fake-react-native@8.3.5':
-    resolution: {integrity: sha512-C3q18LEAwvKmhhwFEmjj+rV5skhp2jhmXQipWD5k/vfrqU8Vvk/RVEuV2r2XfbO40zTUj8NXF/TcTJc9EJfEoA==}
+  '@hanzogui/fake-react-native@8.1.1':
+    resolution: {integrity: sha512-AK+6PLYD3uvScGm5Fx42nGTKY8fvfYHTNui/lNePnW1EN3f6xJs5LqQ4a+rAaU2WfFyTGI23uuGXlxmfrploHg==}
 
-  '@hanzogui/floating@8.3.5':
-    resolution: {integrity: sha512-7NQEQQPlycURN8NeHe9nALTpIiKR8XI+c1L6/tcSCWsvrZ8/JAmNZhiH9T+Jfk2g85Q3p8usvkyYWbbIRxJ8wg==}
+  '@hanzogui/floating@8.1.1':
+    resolution: {integrity: sha512-QOnx2DzE7Z2Fmvd5jbmT0q1SyfO13yKLQ0leSnmAcVm/UhS9I+tZdytcd23PA+ppMTiUfsiVQCq04ljKfaehLw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/focus-guard@8.3.5':
-    resolution: {integrity: sha512-OfwvfZmgoeIzr4zJGpQ4L1bmMizI2ouiDNo+Je1VRtuQrqKg43iqtxt+8mbjiq/Tf2AsU01DW97w0Yr5Mg4npQ==}
+  '@hanzogui/focus-guard@8.1.1':
+    resolution: {integrity: sha512-3NFcMskIVl/lk7SCbGTR0xoJvTfiwv2LACQeelFFczoI0oI+y3Q4fDl/rcYy2aq7iwk1FVKrtMuS5WKrn7qrGg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/focus-scope@8.3.5':
-    resolution: {integrity: sha512-SV3ryq+JjVASvPxGaTX/VjB6Qaq1dnku6EP15+xZdebFzs6hIkNUCjWmFlu4mOZb7nxq38ePFhXDvXJCRpkpOQ==}
+  '@hanzogui/focus-scope@8.1.1':
+    resolution: {integrity: sha512-+lzXH8Ab4ZWU+gJGZYD8Wmv5p3Ksk5QDLXtbFgUaOnfwCraBx2lQ1WzQO6VCNrOjnTQ6+7wgBgIA07VAOEefWA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/focusable@8.3.5':
-    resolution: {integrity: sha512-R2lw0kBkLB5NzYeX6Sx2VXcPpFnhvLyQc5d+5NIXRHHRYKf7u0reP8WILtTYHYtEfd/hXd9kJ0Rd09SkxwFjAQ==}
+  '@hanzogui/focusable@8.1.1':
+    resolution: {integrity: sha512-tlFySJSuBeTt2chZlCThmZWjGB9AmPgAXII+YhvKo85udpXCvpeJzBw182gfOFaVNwZbOagdbSnOZrpRhw3f1A==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/font-geist@8.1.1':
     resolution: {integrity: sha512-EM9guObDuIiAKTo7r4AhAHTPSY/8dg3O7+u/HNGlQL3dFymNUG4zE0xmUJjrIVKFt+Z20qSVlwqPZuob+9TB1Q==}
@@ -1736,18 +1693,15 @@ packages:
   '@hanzogui/font-silkscreen@8.1.1':
     resolution: {integrity: sha512-poROGDgejud8ZqqXWO+50aMivc2eobt5L68R/U2iZdGiqwqgwga7g4mWjfF2ziS0h6n1N9147+6C9643qeKEtw==}
 
-  '@hanzogui/font-size@8.3.5':
-    resolution: {integrity: sha512-/Opi/bnB8+AfjlHWOWKDTZaTjedw9HHKGG30HPZ6u4VqfSgWYDA8qUDZ+y9oMHBH2iECPw05FE3puZQ/kMIXFA==}
+  '@hanzogui/font-size@8.1.1':
+    resolution: {integrity: sha512-enTQuyNWNc+GodcVl5U9qWt9FnNw+qpJbSl531LowB7fmTwi5Afqlbi7kM6EprIsnrW52BdryKeysjpzEYW3iQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/font-zen@8.3.5':
-    resolution: {integrity: sha512-BbPIlfJ5lvpJ4iZeoMq7K5eLbXfXB5De8lIXJY5OR5NnlPpDgqQQyKCaNMAr/YR45Pq9kt1Qet+QPMkjkUQ7yg==}
-
-  '@hanzogui/form@8.3.5':
-    resolution: {integrity: sha512-t056NpdrIGiZ1o1STiap9tzkV5+IUYy767pp66FImoo4HYpKZqyF3LNvHLNwkap8Uyn5pkbzb9WHyPftlA3FpQ==}
+  '@hanzogui/form@8.1.1':
+    resolution: {integrity: sha512-XNZpSlpWLvPlLe2ZI9Wh6nyp/QUAevuoVh6pDTXrYr/KqF1EUATa2EzjMxoXbq4lJRAtaqMyKRf8dNH7gRABRA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/get-button-sized@8.1.1':
     resolution: {integrity: sha512-YFYiKO6XncAutZXE7x5ZGB+o6kAPjy0xZy+iDOmcsNntWsv7NxSkKon2BA+U4TUs6eyQT1whVtfb3RJH9HbocQ==}
@@ -1779,10 +1733,10 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/group@8.3.5':
-    resolution: {integrity: sha512-PwkvcsJ8B+VPiuJge10amZnvQts7egM68YvsdyBI8CoMygOXLblnHLsg8JKJBvEJylmux3Q8Sbn59t819NRLhg==}
+  '@hanzogui/group@8.1.1':
+    resolution: {integrity: sha512-/6Ytts/dLinBlZtuostsS8r/EAffLQlinxpob1qOjy9x4rS8T4f1JCw/Roa567uEbJOSt8R0OwhWI2mFjbhDZA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/helpers-icon@8.1.1':
     resolution: {integrity: sha512-s7ubV4qsD/hlfy62h6kb5Q0bFfJ5MOqVTuYOEgNpHtDaBONa2hLbmrCAW6NzOqd/CJk62Kpwp+uVqkQwN7Z+aA==}
@@ -1799,15 +1753,15 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/image@8.3.5':
-    resolution: {integrity: sha512-aXBXanl/KUWz8VUDghIVmNbpS51Eszo55Q6Qc4qefA89eInqOMeWxpMAHggKSk+84F6Y3gLpSTDvbTxA6m0TxA==}
+  '@hanzogui/image@8.1.1':
+    resolution: {integrity: sha512-YXX2GQGs+ac3ziYhy0RVheDPVUvc6vnLCGj35JZAy2Lz6ETMP/+jYJFUpJVKdN9EZGDhN5JVqOOUyolm+f8cKA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/input@8.3.5':
-    resolution: {integrity: sha512-FDEDcx+YGsrXrGvkfKgoJzyOAf9/hGnunCZnp+G1xEnaAMG18zYiDKRsfVCJp0sDIoqytA+zqBlnhSWq/sVGgw==}
+  '@hanzogui/input@8.1.1':
+    resolution: {integrity: sha512-7R4kAlj+i9zCf0t844TDwqz7DaBP8ovSuewQMijYUMgR3qUS0uB+uVPyNjge5TeaVXlLQ06NXswKLOWViiOUyw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/is-equal-shallow@8.1.1':
     resolution: {integrity: sha512-UaNcjL/EXzB/gHYyWT3Hid7HVDI9Yug7ZRK9YKKcFWqjSgyYjS47HtE/CDvbclvzBw5IONx+bDn2028RDyxQIA==}
@@ -1819,20 +1773,20 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/label@8.3.5':
-    resolution: {integrity: sha512-g7mes4Rlqf9k9CZfWgQWU+nj7JhVqTLbCvJf3P802bq4FrroqHaeMZz+tcahJKlLWCmMCjORNwF/IQ/JUzQnAA==}
+  '@hanzogui/label@8.1.1':
+    resolution: {integrity: sha512-VzVwVMUInecPs/Dqc0oqoKjHfOJsffo+cIMq0asfxhhDAwEzhA3pnpgfj0atI62WGobsMp9zMmnXDjwAz8Qfnw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/linear-gradient@8.3.5':
-    resolution: {integrity: sha512-tRgMxA2Rw615JpFC6x7yce6X8y1LIHLZMTtNL9zNJwBr4Xp3/sQytVBzwkQ7RqGlCPDTETxiK0+Xh70vuDH8mg==}
+  '@hanzogui/linear-gradient@8.1.1':
+    resolution: {integrity: sha512-bmiAuLWS6l84zTz7KyuICerpEXqk01d/pe8KmEZly4fZ0TCQc5m0WIY71W2FXdTjZf4Z7KElC7kjWFbZ5jqaKw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/list-item@8.3.5':
-    resolution: {integrity: sha512-WmzrCT3srwqB62thcmm9jNGhIuK1u+qBxiQo2CBH4IKyWYqjxX1kD2ETBgN6vKJX/bZs0RaaZ/0sa2CN5YD7Ig==}
+  '@hanzogui/list-item@8.1.1':
+    resolution: {integrity: sha512-CaGvr6hqovoejsoS7uIxlo6gb9CpLk0fAWAAZfjRprp03unmQg4ZQFcQmUP+n+Ao1asaoh6OkQEhLgaUtd6YAg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/lucide-icons-2@8.1.1':
     resolution: {integrity: sha512-ygMk6YZRO2wln+wwWw2GH8HV4IApAiUKVdoqU66qp2lfZUCCPBHFLvpNuhmkh1LHFi/LSR3I8tlAHoLwbmTq8Q==}
@@ -1840,10 +1794,10 @@ packages:
       react: '>=19'
       react-native-svg: '>=12'
 
-  '@hanzogui/menu@8.3.5':
-    resolution: {integrity: sha512-md93k9pyNkB0yUPZOcgIsEOJNIcieYIIi7mw9/FO36XGoJgPERjgTN0B4t4xXPtqDKbXbUwolofOAATIbhyc7g==}
+  '@hanzogui/menu@8.1.1':
+    resolution: {integrity: sha512-voVyxsgyrMAT4hNwpvT4ekVyvPAw6e/hRxu+rS8wKQT/rD5K5mwoNvimJ2BOJKb0xluWjZ/Vb7ufo6weG5lPKg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/native@8.1.1':
     resolution: {integrity: sha512-7CssYoQwdml/Ondp94mqsezBzxVh0SMcYkCN3b1WbzUW2boBEQ5Y8CBsjM1np+jCzAOJTrf4b56vBqKHgGMSwg==}
@@ -1873,15 +1827,15 @@ packages:
   '@hanzogui/polyfill-dev@8.3.5':
     resolution: {integrity: sha512-qu8bzs0ZKRjbO9UeVwkBlIdeSD5jBx1EuUgsQTeTovFWV1ZTmb1elHw+ffW2Gqj7yaGMNsD/Lwl3/DpDTgkkiA==}
 
-  '@hanzogui/popover@8.3.5':
-    resolution: {integrity: sha512-IjYHNtPCUXf1krxA7fQuO5X3Ove66uWWdYmCoZTZivVJmPpdg2Vci4yhFkLN+yXyZdtzGnuSqe0ryJ0DeHgDIA==}
+  '@hanzogui/popover@8.1.1':
+    resolution: {integrity: sha512-B3zWRn3G74QsIjKeD6tPzix7ztlx2Uro1wNnlMVMj7icAgSbUpD2mKiwrF+Vkl7Os523g0/NIrSrxR32ymuJRw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/popper@8.3.5':
-    resolution: {integrity: sha512-dRjwAz3GJ33BacmxdN9Ml5+Warkj0T28JDTs0n+/wYkURVgJEQDIWx+4rYZ/T/kJndi3gEe05Ma4j4qRFadxew==}
+  '@hanzogui/popper@8.1.1':
+    resolution: {integrity: sha512-liPsiBgOD8IEASJdYvbsbe7qLS4JYRWMdgFLmuL8+kdZZfv9GJRcgdeS2DUiNVrh7XipkOZKPN7JxXPPRi3AJA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/portal@8.1.1':
     resolution: {integrity: sha512-8l4+pOzr3vNligONHiXbwjmIWnOL5CGne15xIkfhq5eGOPiEFt1tsqHob5nhKgTb12HJ6Qnv97HqZOi1yLa81g==}
@@ -1895,20 +1849,20 @@ packages:
       react: '>=19.2.8'
       react-dom: '>=19.2.8'
 
-  '@hanzogui/progress@8.3.5':
-    resolution: {integrity: sha512-kE4Q7EKV5QnAEbVcZnwSVI9/bZxZv5KYfcrp75QM8YQxhi4kbZKkAg1sr4/nOvX7+tOMcfjRD01mmPvTm1C8SA==}
+  '@hanzogui/progress@8.1.1':
+    resolution: {integrity: sha512-OU5HCFMDespwC8TYA7V8H4NapVjm9QPecZe+Vj41Ax2Iitp0bJvDCMpEVB2YIBGebPPgcAHtcDF/dAIbc8pjDQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/radio-group@8.3.5':
-    resolution: {integrity: sha512-7bb/d1iewN/WSAP/7Ga8Dkh1nQGOxK7ugqA+OflZsOzFZDO3HtAYKNJtj5VtMB3crI78xbKKTEUL0ebqckq0Sw==}
+  '@hanzogui/radio-group@8.1.1':
+    resolution: {integrity: sha512-LBoEaFjhptGhpSvgYb30uxswxiRnvHz4ENQ3iGpwsTvQO/vx6h8IOC7JL6XP+5LFXY9Nd6jGrSv3+a5QP84euA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/radio-headless@8.3.5':
-    resolution: {integrity: sha512-1rrUivNguMcUCYFGJBfZedwZ9VSfviAXeLkuZLMvVcqgF2KQSanIsZQ7qpjBQ1Iy3lhH3+qzgQIxC2Vv6bNlVA==}
+  '@hanzogui/radio-headless@8.1.1':
+    resolution: {integrity: sha512-QKmDv8uUzXEUir7lmyadRPkDBYw4Z2HYTdEhT19lcTDPiLo3khQnXbRBpBcTuBQY1EBSTwU0C1bWoyYGXUizXg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/react-native-media-driver@8.1.1':
     resolution: {integrity: sha512-z/BlEOV3e2kdbwvQjfxt5UHEubwZt3REdJwzOtwK4ETa8FBtf4JrGu4vkxEl80246sE/g98Z9TItYC8baWSytA==}
@@ -1926,47 +1880,44 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/remove-scroll@8.3.5':
-    resolution: {integrity: sha512-qenDaoNvl98/AbPrwKggHXmv27ruJ8lYatCJRFjY3SoRov33mQwyQJUffKajP9AXl5OEgzoa0GSpl6zINj0TuA==}
+  '@hanzogui/remove-scroll@8.1.1':
+    resolution: {integrity: sha512-RxUDHkevlGxkDFck0bE6Eb7OiLv2pWHBhtqK+En35pAr7c2pf6MdQjXztOhHsqhoZrtlYrP5PoowbyMZPmWXbA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/roving-focus@8.3.5':
-    resolution: {integrity: sha512-efmygWPpKCDo8GNHjTe408WkDJzDyKO5lb69gyU7kxAhblbpISxpY9G/tv7aU61uZukawnXauQOhOjVDWB0c1Q==}
+  '@hanzogui/roving-focus@8.1.1':
+    resolution: {integrity: sha512-S1XqqNx5If6y+W02Km+e9BqbIcjtbtlovXqmr5j1iaFdoYfnv+Gb2B/e5r69obS4tNPZl3j0ZvCUKSlovQ+XgQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/scroll-view@8.3.5':
-    resolution: {integrity: sha512-cLIZ49L389E5dkX5PR0AQdY7HpgPzGKj7lsXMEMYrfpciB1MOwzwNjrf3VDYizEnNMLBT0xrS0AGbkjn8+wPTQ==}
+  '@hanzogui/scroll-view@8.1.1':
+    resolution: {integrity: sha512-JZB+ADrnne/iVPLP6xAy1Ajk2wUZ66+6uhtTvSfQhAGFN8mnFfE8cy71wzR0Yd1pPXzebvEqhxINvR0/ZT/a4w==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/select@8.3.5':
-    resolution: {integrity: sha512-YRcYFydk2yDy6RecEUNZ+T2pGbYKEOtl03YkL69ksehtSMWKq9DcJ1rnj8kIp+9HI96oe2elJmVRKb7awBgGHw==}
+  '@hanzogui/select@8.1.1':
+    resolution: {integrity: sha512-Dl59EZhD669jbQV5mRsyrCfCSNlMjUlKgyzsI8AhA1HfjqPtPbNwXlfl8yYfhQxaVW0aPrrxs3i99TrVC5ceGA==}
     peerDependencies:
-      react: '>=19.2.8'
-      react-dom: '>=19.2.8'
+      react: '>=19'
+      react-dom: '*'
 
-  '@hanzogui/separator@8.3.5':
-    resolution: {integrity: sha512-WEOTJ6kt4Gjr1N7TtBJ+ZFExXXaEb6n5d3DIzOpkKQv1o62zMHqXvBfycKm4g0n8tbYT8Dw3119+7YbbKY9OcA==}
+  '@hanzogui/separator@8.1.1':
+    resolution: {integrity: sha512-FJgXrazrWjaJTChLRriYTdhxpvBh6Xmadwi0+QYHifEU+wFAMghNgSB7/OhXFyzI7VzZ2+gQChrEstaS/PUWXw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/shapes@8.3.5':
-    resolution: {integrity: sha512-YPzDYFgFf0D1mT/rX5AG2g8w3kOVQRAk0Sx8xz1q7cDm0pXL+8ZMv1/p+bUFBxXZAW160FqG5WCwYapurM5mYA==}
+  '@hanzogui/shapes@8.1.1':
+    resolution: {integrity: sha512-Jdq2qRGMpaNxCKnAee46JXA+eTuhCUQBuPCahpaEpXx7pQGUqWWEumXlWRBYPWqx69Pomkc679H/obJq157YMA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/sheet@8.3.5':
-    resolution: {integrity: sha512-StWTC6KQiccMFpVMjhschuV9C7wU3MLrM9iKuOJe/a2zh3R77TNwuR3GGiUtGpyze6Hwp2jhqZsqWJ6xCuq1VA==}
+  '@hanzogui/sheet@8.1.1':
+    resolution: {integrity: sha512-wXA+TlTpIrKRo+F/1J4oxMP/1kFWO8cx3JGszYODMRWl3Z7Shf8GZhCJxY5BTpsy24UgjAUlFQ4QAIBFnWYuJg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/shorthands@8.1.1':
     resolution: {integrity: sha512-FQqwUwWCvH871DIAZDEOLs89EzXhVrzPDEnpLnI0fw5ecQz0eJL48bdsWoxMB4y14C7At66ghSTIQe6fWoUJdQ==}
-
-  '@hanzogui/shorthands@8.3.5':
-    resolution: {integrity: sha512-K0p0YmIZm+xM7lUuhNBMl2EjhiJHjrTRWcG7VjJ4qJYhz+YtcsOjIEpGVcBoFA4fgWlUFHoAkxrfa7pb7mqTzw==}
 
   '@hanzogui/simple-hash@8.1.1':
     resolution: {integrity: sha512-ZDvD9UEFDcyCPKAsIqdJhkR35sTdTpNqVCLMjio9lmLpLuuiIlUeKGQjd07lyRL6Yr3hGz3zp76MQOKnGxRiBQ==}
@@ -1979,25 +1930,20 @@ packages:
     peerDependencies:
       react: '>=19'
 
-  '@hanzogui/sizable-context@8.3.5':
-    resolution: {integrity: sha512-b1VgXi3Jd8OTwcrac8heOZCVRnNcOyRdNjWHpygqAO22wz6SUdZiv2T00JY+Dc6ss80qtZXqTO0k1g9XblDWsA==}
+  '@hanzogui/slider@8.1.1':
+    resolution: {integrity: sha512-9vc+3QPM0GgnNNjf4AvRHXmoTT4s7WtxucOaK2/uC49Km4fWPKci+yoeulzaX9L1P6rAk/BkqOmA5Le3KRXrRQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/slider@8.3.5':
-    resolution: {integrity: sha512-0l5EKRFAFDgfaqd9ft9KKB+hnoDoy6ak66KumV1FCd2NHTQQaMLCof7L+qCAS8NFIh/zuaEFFXjN8P86pkLY/g==}
+  '@hanzogui/spacer@8.1.1':
+    resolution: {integrity: sha512-LHS5Xf7dDJblHJhecoKQFfg7ijJPMHPxMeetnwLG1GXB7R10zIxcRq/9pO2C9mHTGHSOt0E+AK13bb2mSyKVcg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/spacer@8.3.5':
-    resolution: {integrity: sha512-8iSsU14bpeOb/kiWLa9qSvwCT3S8nowTg+/GZq78LG52ELxDxVSWAZs72GS79Aq6qDvvSAAPJETLY3upMaGmFA==}
+  '@hanzogui/spinner@8.1.1':
+    resolution: {integrity: sha512-36YI4Nl10yuq2g4qzLKV8X3QIblW2M02JP/KB8vIeKz+SDLdy5hDZwi25XDCWbCZ9Mhp1Iw0WmqNfWkoIWvu+Q==}
     peerDependencies:
-      react: '>=19.2.8'
-
-  '@hanzogui/spinner@8.3.5':
-    resolution: {integrity: sha512-WeotmaXsRrjauymk52UrraaZOBS8P84XgFd5TAopZrYqzkmxRBZM3p3VsPCFRigVlyr8qMsoNjsMEETWb6UKxA==}
-    peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/stacks@8.1.1':
     resolution: {integrity: sha512-hW7sG7f4SmxUW+/GSHxBBWLS3LA09eRPeMQymQ733yZJMswYDWTvRTCYb25SXXSJZYtWLdrrJKSXxNAI8PNygA==}
@@ -2019,20 +1965,25 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/switch-headless@8.3.5':
-    resolution: {integrity: sha512-2X65Tz97ychVyFOq0jNff8aadLKZbsHm3PXxrmdMoDTPbu78/A/JHSA5/UKEPOKTuLCV7qrwx9GK093QF6s9iA==}
+  '@hanzogui/switch-headless@8.1.1':
+    resolution: {integrity: sha512-dVSKu+uPYDTh3N4Cr6YCEhxkWagtqdWD4ZEkVPDxV8k+XCC8K/vbMW2bn+EPKRqYPlfdzSLOjIWQcY7E3mqxBQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/switch@8.3.5':
-    resolution: {integrity: sha512-bWp+tXf8cXlx6r87dusckbF1T0l4DxXAZ6r7xO7bi4MIRhaA6aNDPfVYbhaz4mNl58ctsG4kx2UDEhETpfhLOQ==}
+  '@hanzogui/switch@8.1.1':
+    resolution: {integrity: sha512-U+z1rBUcsJQk/6oOqG31zSSB9yOK4pI/q39U4X1WsxgeuhtJ2IR2h1gCuTsVH0l2Qjm8XjUSi7/WnnFS7DRIsw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/tabs@8.3.5':
-    resolution: {integrity: sha512-TG+SbiD7cd/90IqW1P+YQxV7ujYkBxcpUWmXYcVnksXNjbl5FpelCGpcAWYjog8OpvPxEz4RfRKSdqCm9SavLQ==}
+  '@hanzogui/tabs@8.1.1':
+    resolution: {integrity: sha512-VDJGGJEverXdgL+uwrPU1u9A6ndlILag6Kj4+rqIeMhVBlvB5XIzsUfKRl4V7re/fy8W+rrBmxfwhKQB44fJZA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
+
+  '@hanzogui/telemetry@8.1.1':
+    resolution: {integrity: sha512-w2+r73AcudQAecGoIfr3D19kYSZCshV5npegZgIr1BeQ9dfOmpzbzNmRvSvOhu+lrhmmcSHRTnPEp5V4tj1u7Q==}
+    peerDependencies:
+      react: '>=18'
 
   '@hanzogui/telemetry@8.1.3':
     resolution: {integrity: sha512-YTFHmcwqhTFPWwTkYt3XUfC0u02MX/yWjUqywoiqz5gHVxwOWWNntasabYncxeXxbTmq+GJYQdSekH4CSUab+w==}
@@ -2057,10 +2008,10 @@ packages:
   '@hanzogui/theme-builder@8.1.1':
     resolution: {integrity: sha512-+BsSFCdmDGLjBNaJ15k+lauwfyPp5+qqeNKt6h3D8O6PFNEWpK53moFb5/gfrFqSup+9v0FxGa4GC+imqcPR2A==}
 
-  '@hanzogui/theme@8.3.5':
-    resolution: {integrity: sha512-AxvHxZSEtihMBQZx6Jmz7HIJlLLaXlnte2IAg8WHez+VREnzhzObV65ShyXY27c57XaPaHK4dNa7IYtckkWycw==}
+  '@hanzogui/theme@8.1.1':
+    resolution: {integrity: sha512-c07UpwvltOuolZPc+Qxj4etzQ82XyO36JHcI4qGZP+UWTbS5r9B0CT8TY7BZswzZUqmw9qwnlvuMlVpEgO30QQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/themes@8.1.1':
     resolution: {integrity: sha512-4FgY7aSCCaB7Q5GxoJD3p28t3vHx8+OQVmQxok5FwaVyKFHtpiPjzjObVmRprUERoCaccs5DJGVVU0palBo18g==}
@@ -2081,15 +2032,15 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/toggle-group@8.3.5':
-    resolution: {integrity: sha512-cwXNKYhQci3c7aipuisCtq7EzqRtLNGvII1hRbEPdAqJNYiqc12dm4AQcWFlEkjms+gdPQ+ppwHkslX2Rx3pQg==}
+  '@hanzogui/toggle-group@8.1.1':
+    resolution: {integrity: sha512-J/cbKBlxtpfQxKSQdNwsB/ixoCnPCnUGTiADBggMMHXyZm2qmAOc6JrbexHGzcQ72VyQgvBQ89PnnaZbu60rbQ==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/tooltip@8.3.5':
-    resolution: {integrity: sha512-9Pcqtsr75zEYxRX2ueD6d4UDezChjNzBzcvtiMuN13v9ksui5RNYJ0gsIMnh1874rZnB1LxJs5ZtyZSmlxsAjQ==}
+  '@hanzogui/tooltip@8.1.1':
+    resolution: {integrity: sha512-BwiT8ie85F8JO6Iq+2JoPetT0D4dibB8udIvV4nuNsVib19K66m0xtyvEj/ygJXTEORIhL6JTrHmv5TGW9ZFww==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/types@8.1.1':
     resolution: {integrity: sha512-BpVyhCxTQ6nroHyYFZA9On3Fl9uhBZCaqgF5n9SMh/mgmfC9+oqcyhNN2lBTx72uoETiyzc6w6tGamHajG0Dtw==}
@@ -2097,10 +2048,10 @@ packages:
   '@hanzogui/types@8.3.5':
     resolution: {integrity: sha512-hxznA5LTVVQwhRfR0XiUklz5O4zaa/eipZYGff7/tdkn5rvcjESXZnqIJXjrGohdLSePVJmZsb0a0FpxMpAdRA==}
 
-  '@hanzogui/use-async@8.3.5':
-    resolution: {integrity: sha512-hiFpgfb2iNy3irKGdRJ4GA6AerX/pq2B8nJpYXZiC0tbYYhKC9GYVtolxAQClwBrvAA/X5UbYyu0l7xu86cDLA==}
+  '@hanzogui/use-async@8.1.1':
+    resolution: {integrity: sha512-FDdocO58EMlFIG1uQYaDQb4tRemzDn4H4NNTRrcOG1s/AAJhTOdaPrB1GNrn4CTMeEwcP6SzX1unvAkdcv7F1Q==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/use-callback-ref@8.1.1':
     resolution: {integrity: sha512-jmUp1XP2dG54w9OxxQuO2768btEh3mTzLCMrGhOk7rMu913hPAIl3NBkBj9XqP6Aef4ToKiAJSuG5LEfzJ3NXA==}
@@ -2132,10 +2083,10 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/use-debounce@8.3.5':
-    resolution: {integrity: sha512-vU4RHh7E1/H7M6ZnyJphURH4orjykGXa/1ZcDVr29nff6fZbUG1s+EiGtuJgUps2IE7Y6CJXMad+kJNIbL1h8w==}
+  '@hanzogui/use-debounce@8.1.1':
+    resolution: {integrity: sha512-2aW06L8Pbe/aW3d7ZMmVtBW/H5VWJY4TTEINvfCFbeJuERM8gV34WOSrIdaEaXEcwS8bHR33wkpJ0oXx/+ezcg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/use-did-finish-ssr@8.1.1':
     resolution: {integrity: sha512-wKVYOCME75V65pq4+zVivNw0yojtLvdt6xHqJeydgiJwrCCXpj3QSO+DE4+l6l6GqogcHIv65T9B8FD3dOX9JA==}
@@ -2147,10 +2098,10 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/use-direction@8.3.5':
-    resolution: {integrity: sha512-7HqIj2lhB6IOKRs6ixUCstozHDoMGJZrEmwSWKGHMdRobqq+717hbHQxZiyCQisGvCwRlLks4LIM4zvZ0S4+bw==}
+  '@hanzogui/use-direction@8.1.1':
+    resolution: {integrity: sha512-ahVftcBzjOTYCeWreraxwOvT5pw7y2EiAWAEm50Vc3uRlfsRTTJfWqg1c5jhKUqHGdoEiEirY/UdzdU5JfvIHw==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/use-element-layout@8.1.1':
     resolution: {integrity: sha512-ZcuS1QgX6Xk4/hWxhgDNskc2e9awxlKpsSu3TfQavX3dSoteunpTRaofpt42yJTLYlQwfOJBA2cpjeqPB0vIyA==}
@@ -2192,10 +2143,10 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/use-keyboard-visible@8.3.5':
-    resolution: {integrity: sha512-Ct+/mxv0aZI5dsjSgPENuf0mJ6NHqwyR5YyqMbTaxE7rxXZokPeuf1MdouMO/jUZm6duHFK0XiCyFN6Y9V8Vdg==}
+  '@hanzogui/use-keyboard-visible@8.1.1':
+    resolution: {integrity: sha512-7HAp2or4qyljFTeY8+7zdMCfHWI4aB4V1njImmazfN03DMhdq+/4h0RgBhnrJJEG7YZ5S2p+8AF2IM5dtVFiBA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/use-presence@8.1.1':
     resolution: {integrity: sha512-n2KXD/iVoKYmwdMSrTs4lKrLnQn+NlXXOxNFRRluUJ6vc1oiuezbmDNmnOF4tJ+sufSYdptbfSETKxJ70ThjNA==}
@@ -2207,15 +2158,15 @@ packages:
     peerDependencies:
       react: '>=19.2.8'
 
-  '@hanzogui/use-previous@8.3.5':
-    resolution: {integrity: sha512-lSKfGBpABWMjb7bbeb3w3/BF/ik1mHrMUAXrFol8mIFBWbgD2dHpfEKhruDWRi8wRgc3IDvmGeUbS02z8qRb3g==}
+  '@hanzogui/use-previous@8.1.1':
+    resolution: {integrity: sha512-6VudpFgneip/HDMQsA+14TRwH5PhDeWS40hy/tt3S7v8h20fJlIfWdzO3O2g3Fb5NCYCTUQ8QDqP0D+P6VGXcg==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
-  '@hanzogui/use-window-dimensions@8.3.5':
-    resolution: {integrity: sha512-KwsAmT01H1fY0q5Oc6Gj+yd4jJHzOZxOlwo0vfTafG25RTxewHlmEi2/gOcNQr3uDChfxF9IwOF45nd5TkQY0Q==}
+  '@hanzogui/use-window-dimensions@8.1.1':
+    resolution: {integrity: sha512-zJoMqU4zc6dgEGAgoosAHogQ7mO7rCKqxfYdbOOh9rYB3zyWPfe+TEBS7N16JTWq/IiN/PCAe111IsjJWDFaeA==}
     peerDependencies:
-      react: '>=19.2.8'
+      react: '>=19'
 
   '@hanzogui/visually-hidden@8.1.1':
     resolution: {integrity: sha512-pIVCeIeAHlq55xUQuCHnXtsteUbZKP5PtZu7cBsldXyfFW0Yv/TLz3aoDUncG4YXvv6KBwc63Esj74zrvtCCEA==}
@@ -2248,11 +2199,6 @@ packages:
     resolution: {integrity: sha512-qFJ8koJcMRWXBhdJ8LaNjeMDJbOgdgiCdLtK7yAViHhuwmMcq7Nnbh1M1f2zYjPGllDbODZehDjPpK+k66a9aw==}
     peerDependencies:
       react: '>=19.2.8'
-
-  '@icons-pack/react-simple-icons@13.15.1':
-    resolution: {integrity: sha512-S35E7vJlJzMeoqjwwI7ZmQUJ2W+2KspnB6bc49KdoDGwp5mCgAy9L3sscfWMewQSMgBdPU8KWWwpSGq5DJyAFw==}
-    peerDependencies:
-      react: ^16.13 || ^17 || ^18 || ^19
 
   '@img/colour@1.0.0':
     resolution: {integrity: sha512-A5P/LfWGFSl6nsckYtjw9da+19jB8hkJ6ACTGcDfEJ0aE+l2n2El7dsVM7UVHZQ9s2lmYMWlrS21YLy2IR1LUw==}
@@ -3188,126 +3134,6 @@ packages:
   '@types/yargs@17.0.35':
     resolution: {integrity: sha512-qUHkeCyQFxMXg79wQfTtfndEC+N9ZZg76HJftDJp+qH2tV7Gj4OJi7l+PiWwJ+pWtW8GwSmqsDj/oymhrTWXjg==}
 
-  '@typescript/typescript-aix-ppc64@7.0.2':
-    resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [ppc64]
-    os: [aix]
-
-  '@typescript/typescript-darwin-arm64@7.0.2':
-    resolution: {integrity: sha512-gowzar9MwS/aRWp6f3a4KUqzRjAZjOsmGNCM6LcTgXum+dBfgsBVMN+AgvOCCbguXyick6LJhpBszxMebJ8syA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@typescript/typescript-darwin-x64@7.0.2':
-    resolution: {integrity: sha512-SZ9xZInqApNlNGc9s0W1VSsktYSOe9cFqNOIqmN1Gs8SmkjKZYFt017G4VwPxASInODuAdbTW7sXiFUf893RgA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [darwin]
-
-  '@typescript/typescript-freebsd-arm64@7.0.2':
-    resolution: {integrity: sha512-W5NH4y/J0plIIS5b2xvTEkU7JFxyqdMAOgf+Ilhl0vHQXKO5dZoxd+C/jEtq56c4F3wk71RB4BMRQ2XdI+bwYQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [freebsd]
-
-  '@typescript/typescript-freebsd-x64@7.0.2':
-    resolution: {integrity: sha512-UMGDx5sTpzNw3WiPebH7l90IWfJggEd+egHt/q6p7/Cm3zqoV7VxkGXt+3DxPIw8CcmvAB0j3sVVfbhX+M4Tpw==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [freebsd]
-
-  '@typescript/typescript-linux-arm64@7.0.2':
-    resolution: {integrity: sha512-Qh4eU4/y3yDjnfjjyPYihMj5/ODIlmt+Bzu17OI+fiSRDW57QmU5SiN63exPRNJPKUzcc1INa1NXdrJ+MqHjUQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [linux]
-
-  '@typescript/typescript-linux-arm@7.0.2':
-    resolution: {integrity: sha512-gffT3xPz9sR7j/YJExkyPntrI0P2EP9XbOyWzth2/Gs0RstK+90RBcO0ncXoXy/beYll1SXw846Nf2zdnEz0QQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm]
-    os: [linux]
-
-  '@typescript/typescript-linux-loong64@7.0.2':
-    resolution: {integrity: sha512-uEHck9i8hoAzXPiYRib1O7miOnz23SxIeVl6F4LXox+qov1K35jHcEW6VHKvZI+pyvl7fZEP4MCU5LYvIq1GuQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [loong64]
-    os: [linux]
-
-  '@typescript/typescript-linux-mips64el@7.0.2':
-    resolution: {integrity: sha512-R4KvAMnE43W5Qeqb0Ly56O3mWMWIAgsMyz36DCaycd5nbg/9kzm0liw3JocfRqyJY0KPmzFjbswozXyW0DnIYA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [mips64el]
-    os: [linux]
-
-  '@typescript/typescript-linux-ppc64@7.0.2':
-    resolution: {integrity: sha512-DORx5b3sd/4S7eayxm4FQv+A7CrkUIGRaHiwI8oiHTAI1fAPWhF4J0vAlkC8biAlHSVVwxMQ3tjZ2/DVbnQiiA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [ppc64]
-    os: [linux]
-
-  '@typescript/typescript-linux-riscv64@7.0.2':
-    resolution: {integrity: sha512-wf0jqEDOjrPRnKwYRyyJDRo11KMbvMFrU+q4zqKyChODBzvlkbhNQfKvLxQCcwTpdDaXSHZTVuh0JoCrKCUMHQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [riscv64]
-    os: [linux]
-
-  '@typescript/typescript-linux-s390x@7.0.2':
-    resolution: {integrity: sha512-IkwJc3L7yhytWd/ewjyxNDfOmswCm9GWMJT/ue/dU4aZNbwZeYAetq42VyLmsmSjvoX7z74X6ZaYCtzAr0EuGw==}
-    engines: {node: '>=16.20.0'}
-    cpu: [s390x]
-    os: [linux]
-
-  '@typescript/typescript-linux-x64@7.0.2':
-    resolution: {integrity: sha512-EYdf2cNg7rgCWJnxCdJ+F3V39O8ihb37eHAu1LK8oAFizgTQbPOK7zHHXbPt8rX24COqODXeI3sIf0fCXG7H/A==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [linux]
-
-  '@typescript/typescript-netbsd-arm64@7.0.2':
-    resolution: {integrity: sha512-+polYF4MF04aPpO5FTkHran9yUQDSXqy5GiSDKpsll5jy3l3+g9QLhpf39T+ePtefhXLOGrLl0QIjkQP6VnelA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [netbsd]
-
-  '@typescript/typescript-netbsd-x64@7.0.2':
-    resolution: {integrity: sha512-8YIT0EHM/3dq10ZOVF/A7pc/YSMtbcecct4rWtexrnSCHOPcpC2KTLXfTCR6vDpnSiY12heNb1GiN/wu+T/FyA==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [netbsd]
-
-  '@typescript/typescript-openbsd-arm64@7.0.2':
-    resolution: {integrity: sha512-APT8+ClYnuYm1u9+kgGXoMj2VzWzcymwh2gNSQVySHfkRDGOTVkoWLjCmOQSaO+PoqQ57B0flRp9SA+7GnnkzQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [openbsd]
-
-  '@typescript/typescript-openbsd-x64@7.0.2':
-    resolution: {integrity: sha512-yX7s+Q0Dln0Dt9tEzZsAjXXR/+ytBM7AlglaqyeMPxQszJ1JhlJdZ6jLA+IzldHtflX81em7lDao1xXu+aRRkg==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [openbsd]
-
-  '@typescript/typescript-sunos-x64@7.0.2':
-    resolution: {integrity: sha512-dLJDGaLZ1D4HPQn62u1n8mBDkJREwMsAkCdkwd4Ieqw+x3TUyTsqY0YiBCtE6H6OzzgGk3iuZ3vFWRS+E8/d1g==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [sunos]
-
-  '@typescript/typescript-win32-arm64@7.0.2':
-    resolution: {integrity: sha512-Gyl1Vy6OsWesLzmq+EP0Fb7b4Nid5232AvcA2SFcdYreldpNtYFFofPjnt62y9hQy7VTaZp65ICJjuAQRaVcIQ==}
-    engines: {node: '>=16.20.0'}
-    cpu: [arm64]
-    os: [win32]
-
-  '@typescript/typescript-win32-x64@7.0.2':
-    resolution: {integrity: sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g==}
-    engines: {node: '>=16.20.0'}
-    cpu: [x64]
-    os: [win32]
-
   '@typescript/vfs@1.6.2':
     resolution: {integrity: sha512-hoBwJwcbKHmvd2QVebiytN1aELvpk9B74B4L1mFm/XT1Q/VOYAWl2vQ9AWRFtQq8zmz6enTpfTV8WRc4ATjW/g==}
     peerDependencies:
@@ -3523,6 +3349,10 @@ packages:
     resolution: {integrity: sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ==}
     engines: {node: '>=12'}
 
+  clsx@2.1.1:
+    resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
+    engines: {node: '>=6'}
+
   code-block-writer@13.0.3:
     resolution: {integrity: sha512-Oofo0pq3IKnsFtuHqSF7TqBfr71aeyZDVJ0HpmqB7FBM2qEigL0iPONSCZSO9pE9dZTAxANe5XHG9Uy0YMv8cg==}
 
@@ -3670,10 +3500,6 @@ packages:
 
   entities@4.5.0:
     resolution: {integrity: sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==}
-    engines: {node: '>=0.12'}
-
-  entities@6.0.1:
-    resolution: {integrity: sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==}
     engines: {node: '>=0.12'}
 
   error-stack-parser@2.1.4:
@@ -3868,15 +3694,6 @@ packages:
     resolution: {integrity: sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==}
     engines: {node: '>= 0.4'}
 
-  hast-util-from-parse5@8.0.3:
-    resolution: {integrity: sha512-3kxEVkEKt0zvcZ3hCRYI8rqrgwtlIOFMWkbclACvjlDw8Li9S2hk/d51OI0nr/gIpdMHNepwgOKqZ/sy0Clpyg==}
-
-  hast-util-parse-selector@4.0.0:
-    resolution: {integrity: sha512-wkQCkSYoOGCRKERFWcxMVMOcYE2K1AaNLU8DXS9arxnLOUEWbOXKXiJUNzEpqZ3JOKpnha3jkFrumEjVliDe7A==}
-
-  hast-util-raw@9.1.0:
-    resolution: {integrity: sha512-Y8/SBAHkZGoNkpzqqfCldijcuUKh7/su31kEBp67cFY09Wy0mTRgtsLYsiIxMJxlu0f6AA5SUTbDR8K0rxnbUw==}
-
   hast-util-to-estree@3.1.3:
     resolution: {integrity: sha512-48+B/rJWAp0jamNbAAf9M7Uf//UVqAoMmgXhBdxTDJLGKY+LRnZ99qcG+Qjl5HfMpYNzS5v4EAwVEF34LeAj7w==}
 
@@ -3886,17 +3703,11 @@ packages:
   hast-util-to-jsx-runtime@2.3.6:
     resolution: {integrity: sha512-zl6s8LwNyo1P9uw+XJGvZtdFF1GdAkOg8ujOw+4Pyb76874fLps4ueHXDhXWdk6YHQ6OgUtinliG7RsYvCbbBg==}
 
-  hast-util-to-parse5@8.0.1:
-    resolution: {integrity: sha512-MlWT6Pjt4CG9lFCjiz4BH7l9wmrMkfkJYCxFwKQic8+RTZgWPuWxwAfjJElsXkex7DJjfSJsQIt931ilUgmwdA==}
-
   hast-util-to-string@3.0.1:
     resolution: {integrity: sha512-XelQVTDWvqcl3axRfI0xSeoVKzyIFPwsAGSLIsKdJKQMXDYJS4WYrBNF/8J7RdhIcFI2BOHgAifggsvsxp/3+A==}
 
   hast-util-whitespace@3.0.0:
     resolution: {integrity: sha512-88JUN06ipLwsnv+dVn+OIYOvAuvBMy/Qoi6O7mQHxdPXpjy+Cd6xRkWwux7DKO+4sYILtLBRIKgsdpS2gQc7qw==}
-
-  hastscript@9.0.1:
-    resolution: {integrity: sha512-g7df9rMFX/SPi34tyGCyUBREQoKkapwdY/T04Qn9TDWfHhAYt4/I0gMVirzK5wEzeUqIjEB+LXC/ypb7Aqno5w==}
 
   hermes-compiler@250829098.0.16:
     resolution: {integrity: sha512-xsgzk+mUyvt9t1nUbF8USBlYxajTUtPJhVZ86q85s/SEoMKCF+52YZcudb0ENSnV3T3lV9mgB3s6R7+pH90zgw==}
@@ -4580,9 +4391,6 @@ packages:
   parse-entities@4.0.2:
     resolution: {integrity: sha512-GG2AQYWoLgL877gQIKeRPGO1xF9+eG1ujIb5soS5gPvLQ1y2o8FL90w2QWNdf9I361Mpp7726c+lj3U0qK1uGw==}
 
-  parse5@7.3.0:
-    resolution: {integrity: sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==}
-
   parseurl@1.3.3:
     resolution: {integrity: sha512-CiyeOxFT/JZyN5m0z9PfXw4SCBJ6Sygz1Dpl0wqjlhDEGGBP1GnsUVEL0p63hoG1fcj3fHynXi9NYO4nWOL+qQ==}
     engines: {node: '>= 0.8'}
@@ -4803,9 +4611,6 @@ packages:
   regjsparser@0.13.2:
     resolution: {integrity: sha512-NgRBy2Nx/bE+9F27nVHnqcN5HjyLmecqsqx2PJHu3/IEtADD4WuxuXIVExD5PoSDFVrl78dOonfcOe5O+5nbzQ==}
     hasBin: true
-
-  rehype-raw@7.0.0:
-    resolution: {integrity: sha512-/aE8hCfKlQeA8LmyeyQvQF3eBiLRGNlfBJEvWH7ivp9sBqs7TNqBL5X3v157rM4IFETqDnIOO+z5M/biZbo9Ww==}
 
   rehype-recma@1.0.0:
     resolution: {integrity: sha512-lqA4rGUf1JmacCNWWZx0Wv1dHqMwxzsDWYMTowuplHF3xH0N/MmrZ/G3BDZnzAkRmxDadujCjaKM2hqYdCBOGw==}
@@ -5104,9 +4909,9 @@ packages:
     resolution: {integrity: sha512-Ne2YiiGN8bmrmJJEuTWTLJR32nh/JdL1+PSicowtNb0WFpn59GK8/lfD61bVtzguz7b3PBt74nxpv/Pw5po5Rg==}
     engines: {node: '>=8'}
 
-  typescript@7.0.2:
-    resolution: {integrity: sha512-8FYau96o3NKOhbjKi/qNvG/W5jhzxkbdm5sj9AbZ/5T5sWqn3hJgLfGx27sRKZWTvyzCP8dLRBTf5tBTSRVUNA==}
-    engines: {node: '>=16.20.0'}
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
     hasBin: true
 
   ua-parser-js@1.0.41:
@@ -5178,9 +4983,6 @@ packages:
     deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
-  vfile-location@5.0.3:
-    resolution: {integrity: sha512-5yXvWDEgqeiYiBe1lbxYF7UMAIm/IcopxMHrMQDq3nvKcjPKIhZklUKL+AE7J7uApI4kwe2snsK+eI6UTj9EHg==}
-
   vfile-message@4.0.3:
     resolution: {integrity: sha512-QTHzsGd1EhbZs4AsQ20JX1rC3cOlt/IWJruk893DfLRr57lcnOeMaWG4K0JrRta4mIJZKth2Au3mM3u03/JWKw==}
 
@@ -5240,9 +5042,6 @@ packages:
 
   walker@1.0.8:
     resolution: {integrity: sha512-ts/8E8l5b7kY0vlWLewOkDXMmPdLcVV4GmOQLyxuSswIJsweeFZtAsMF7k1Nszz+TYBQrlYRmzOnr398y1JemQ==}
-
-  web-namespaces@2.0.1:
-    resolution: {integrity: sha512-bKr1DkiNa2krS7qxNtdrtHAmzuYGFQLiQ13TsorsdT6ULTkPLKuu5+GsFpDlg6JFjUTwX2DyhMPG2be8uPrqsQ==}
 
   webidl-conversions@3.0.1:
     resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
@@ -5733,7 +5532,7 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@content-collections/core@0.13.0(typescript@7.0.2)':
+  '@content-collections/core@0.13.0(typescript@5.9.3)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       camelcase: 8.0.0
@@ -5745,12 +5544,12 @@ snapshots:
       pluralize: 8.0.0
       serialize-javascript: 6.0.2
       tinyglobby: 0.2.17
-      typescript: 7.0.2
+      typescript: 5.9.3
       yaml: 2.8.2
 
-  '@content-collections/mdx@0.2.2(@content-collections/core@0.13.0(typescript@7.0.2))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@content-collections/mdx@0.2.2(@content-collections/core@0.13.0(typescript@5.9.3))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@content-collections/core': 0.13.0(typescript@7.0.2)
+      '@content-collections/core': 0.13.0(typescript@5.9.3)
       esbuild: 0.25.12
       mdx-bundler: 10.1.1(esbuild@0.25.12)
       react: 19.2.3
@@ -6054,7 +5853,7 @@ snapshots:
     dependencies:
       js-yaml: 4.1.1
 
-  '@hanzo/appearance@0.2.2(react@19.2.3)':
+  '@hanzo/appearance@0.1.6(react@19.2.3)':
     dependencies:
       '@hanzo/design': 0.5.27
       react: 19.2.3
@@ -6065,16 +5864,14 @@ snapshots:
     optionalDependencies:
       react: 19.2.3
 
-  '@hanzo/data@1.2.4(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
+  '@hanzo/data@1.2.4(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
       - react-native-svg
-
-  '@hanzo/design@0.5.24': {}
 
   '@hanzo/design@0.5.27': {}
 
@@ -6091,10 +5888,10 @@ snapshots:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  '@hanzo/docs-content-collections@1.2.7(@content-collections/core@0.13.0(typescript@7.0.2))(@content-collections/mdx@0.2.2(@content-collections/core@0.13.0(typescript@7.0.2))(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))':
+  '@hanzo/docs-content-collections@1.2.7(@content-collections/core@0.13.0(typescript@5.9.3))(@content-collections/mdx@0.2.2(@content-collections/core@0.13.0(typescript@5.9.3))(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))':
     dependencies:
-      '@content-collections/core': 0.13.0(typescript@7.0.2)
-      '@content-collections/mdx': 0.2.2(@content-collections/core@0.13.0(typescript@7.0.2))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@content-collections/core': 0.13.0(typescript@5.9.3)
+      '@content-collections/mdx': 0.2.2(@content-collections/core@0.13.0(typescript@5.9.3))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
       unified: 11.0.5
       zod: 4.4.3
@@ -6120,7 +5917,7 @@ snapshots:
       remark-rehype: 11.1.2
       scroll-into-view-if-needed: 3.1.0
       shiki: 3.23.0
-      tinyglobby: 0.2.15
+      tinyglobby: 0.2.17
       unified: 11.0.5
       unist-util-visit: 5.1.0
       vfile: 6.0.3
@@ -6225,10 +6022,10 @@ snapshots:
       js-yaml: 4.1.1
       mdast-util-to-markdown: 2.1.2
       picocolors: 1.1.1
-      picomatch: 4.0.3
+      picomatch: 4.0.7
       remark-mdx: 3.1.1
-      tinyexec: 1.0.2
-      tinyglobby: 0.2.15
+      tinyexec: 1.3.1
+      tinyglobby: 0.2.17
       unified: 11.0.5
       unist-util-remove-position: 5.0.0
       unist-util-visit: 5.1.0
@@ -6257,10 +6054,10 @@ snapshots:
       js-yaml: 4.1.1
       mdast-util-to-markdown: 2.1.2
       picocolors: 1.1.1
-      picomatch: 4.0.3
+      picomatch: 4.0.7
       remark-mdx: 3.1.1
-      tinyexec: 1.0.2
-      tinyglobby: 0.2.15
+      tinyexec: 1.3.1
+      tinyglobby: 0.2.17
       unified: 11.0.5
       unist-util-remove-position: 5.0.0
       unist-util-visit: 5.1.0
@@ -6278,41 +6075,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@hanzo/docs-mdx@15.0.10(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@types/mdast@4.0.4)(@types/mdx@2.0.13)(@types/react@19.2.7)(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(vite@7.3.6(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.50.0)(yaml@2.8.2))':
+  '@hanzo/docs-obsidian@1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
-      '@mdx-js/mdx': 3.1.1
-      '@standard-schema/spec': 1.1.0
-      chokidar: 5.0.0
-      esbuild: 0.28.2
-      estree-util-value-to-estree: 3.5.0
-      js-yaml: 4.1.1
-      mdast-util-mdx: 3.0.0
-      picocolors: 1.1.1
-      picomatch: 4.0.7
-      rehype-raw: 7.0.0
-      tinyexec: 1.3.1
-      tinyglobby: 0.2.17
-      unified: 11.0.5
-      unist-util-remove-position: 5.0.0
-      unist-util-visit: 5.1.0
-      vfile: 6.0.3
-      zod: 4.4.3
-    optionalDependencies:
-      '@types/mdast': 4.0.4
-      '@types/mdx': 2.0.13
-      '@types/react': 19.2.7
-      next: 16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      react: 19.2.3
-      vite: 7.3.6(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.50.0)(yaml@2.8.2)
-    transitivePeerDependencies:
-      - supports-color
-
-  '@hanzo/docs-obsidian@1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
-    dependencies:
-      '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzo/ui': 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/ui': 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       github-slugger: 2.0.0
       gray-matter: 4.0.3
@@ -6334,14 +6101,14 @@ snapshots:
       - react-native-svg
       - supports-color
 
-  '@hanzo/docs-openapi@11.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
+  '@hanzo/docs-openapi@11.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@fumari/json-schema-to-typescript': 2.0.0
       '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
       '@hanzo/docs-stf': 1.0.6(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzo/docs-ui': 17.0.5(3d5fe660e449d2e57e9888af1eb44cce)
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzo/ui': 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
+      '@hanzo/docs-ui': 17.0.5(a281781df37a1d9e047a26d7b08ae04f)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/ui': 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@scalar/json-magic': 0.10.0
       '@scalar/openapi-parser': 0.24.8
@@ -6365,13 +6132,13 @@ snapshots:
       - react-native-svg
       - supports-color
 
-  '@hanzo/docs-press@1.0.0(1b50aa91ac800b48174e9ad0a17c425a)':
+  '@hanzo/docs-press@1.0.0(42c65b6057481d7d2278513b198cd705)':
     dependencies:
       '@hanzo/docs-core': 17.0.0(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
       '@hanzo/docs-mdx': 14.2.8(6ffc2612bd880848f08f51e766ab7852)
-      '@hanzo/docs-ui': 17.0.0(f83c6546ecc9f8911a534b8807165d9d)
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzo/ui': 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
+      '@hanzo/docs-ui': 17.0.0(7169c58e0688d8f601ffdd1ee37defc7)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/ui': 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
       '@mdx-js/mdx': 3.1.1
       '@vitejs/plugin-react': 5.2.0(vite@7.3.6(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.50.0)(yaml@2.8.2))
       '@vitejs/plugin-rsc': 0.5.34(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vite@7.3.6(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.50.0)(yaml@2.8.2))
@@ -6409,7 +6176,6 @@ snapshots:
       - '@types/node'
       - '@types/react'
       - algoliasearch
-      - encoding
       - jiti
       - less
       - lightningcss
@@ -6418,7 +6184,6 @@ snapshots:
       - mdast-util-mdx-jsx
       - next
       - next-themes
-      - react-hook-form
       - react-native
       - react-native-reanimated
       - react-native-svg
@@ -6434,12 +6199,12 @@ snapshots:
       - waku
       - yaml
 
-  '@hanzo/docs-python@1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
+  '@hanzo/docs-python@1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
-      '@hanzo/docs-ui': 17.0.5(3d5fe660e449d2e57e9888af1eb44cce)
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzo/ui': 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
+      '@hanzo/docs-ui': 17.0.5(a281781df37a1d9e047a26d7b08ae04f)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/ui': 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       js-yaml: 4.1.1
       react: 19.2.3
@@ -6456,25 +6221,25 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.2.7
 
-  '@hanzo/docs-twoslash@4.0.0(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react@19.2.3)(typescript@7.0.2)':
+  '@hanzo/docs-twoslash@4.0.0(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react@19.2.3)(typescript@5.9.3)':
     dependencies:
-      '@hanzo/docs-ui': 17.0.5(3d5fe660e449d2e57e9888af1eb44cce)
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzo/ui': 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
-      '@shikijs/twoslash': 3.23.0(typescript@7.0.2)
+      '@hanzo/docs-ui': 17.0.5(a281781df37a1d9e047a26d7b08ae04f)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/ui': 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
+      '@shikijs/twoslash': 3.23.0(typescript@5.9.3)
       mdast-util-from-markdown: 2.0.2
       mdast-util-gfm: 3.1.0
       mdast-util-to-hast: 13.2.1
       react: 19.2.3
       shiki: 3.23.0
-      twoslash: 0.3.6(typescript@7.0.2)
+      twoslash: 0.3.6(typescript@5.9.3)
     optionalDependencies:
       '@types/react': 19.2.7
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@hanzo/docs-typescript@6.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@types/estree@1.0.8)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(react@19.2.3)(typescript@7.0.2)':
+  '@hanzo/docs-typescript@6.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@types/estree@1.0.8)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(react@19.2.3)(typescript@5.9.3)':
     dependencies:
       '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
       estree-util-value-to-estree: 3.5.0
@@ -6485,11 +6250,11 @@ snapshots:
       remark-rehype: 11.1.2
       tinyglobby: 0.2.15
       ts-morph: 27.0.2
-      typescript: 7.0.2
+      typescript: 5.9.3
       unified: 11.0.5
       unist-util-visit: 5.1.0
     optionalDependencies:
-      '@hanzo/docs-ui': 17.0.5(3d5fe660e449d2e57e9888af1eb44cce)
+      '@hanzo/docs-ui': 17.0.5(a281781df37a1d9e047a26d7b08ae04f)
       '@types/estree': 1.0.8
       '@types/hast': 3.0.4
       '@types/mdast': 4.0.4
@@ -6497,12 +6262,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@hanzo/docs-ui@17.0.0(f83c6546ecc9f8911a534b8807165d9d)':
+  '@hanzo/docs-ui@17.0.0(7169c58e0688d8f601ffdd1ee37defc7)':
     dependencies:
       '@hanzo/design': 0.5.27
       '@hanzo/docs-core': 17.0.0(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzo/ui': 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/ui': 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
       '@hanzogui/config': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-reanimated@4.5.3(react-native-worklets@0.11.4(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@hanzogui/next-theme': 8.1.1(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)
@@ -6524,12 +6289,12 @@ snapshots:
       - react-native-reanimated
       - react-native-svg
 
-  '@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce)':
+  '@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f)':
     dependencies:
       '@hanzo/design': 0.5.27
       '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzo/ui': 8.27.15(338ed3c9ebe519f27d9ef61651af770f)
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/ui': 8.0.111(e7eb3eda99625f4bbadd1189914dcba7)
       '@hanzogui/config': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-reanimated@4.5.3(react-native-worklets@0.11.4(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@hanzogui/next-theme': 8.1.1(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)
@@ -6551,21 +6316,21 @@ snapshots:
       - react-native-reanimated
       - react-native-svg
 
-  '@hanzo/docs@17.0.4(670789166b83a5cba4205381e81643b8)':
+  '@hanzo/docs@17.0.4(1e95e084a0ad774b15d144049922f285)':
     dependencies:
       '@hanzo/docs-cli': 2.0.0(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)
-      '@hanzo/docs-content-collections': 1.2.7(@content-collections/core@0.13.0(typescript@7.0.2))(@content-collections/mdx@0.2.2(@content-collections/core@0.13.0(typescript@7.0.2))(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))
+      '@hanzo/docs-content-collections': 1.2.7(@content-collections/core@0.13.0(typescript@5.9.3))(@content-collections/mdx@0.2.2(@content-collections/core@0.13.0(typescript@5.9.3))(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))
       '@hanzo/docs-core': 17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3)
       '@hanzo/docs-docgen': 3.0.7(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@types/estree@1.0.8)(@types/hast@3.0.4)(@types/mdast@4.0.4)(mdast-util-mdx-jsx@3.2.0)
       '@hanzo/docs-mdx': 14.2.8(972f719957362a47d894809b8a84eafd)
       '@hanzo/docs-mdx-remote': 1.4.6(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@types/mdx@2.0.13)(@types/react@19.2.7)(react@19.2.3)
-      '@hanzo/docs-obsidian': 1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
-      '@hanzo/docs-openapi': 11.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
-      '@hanzo/docs-press': 1.0.0(1b50aa91ac800b48174e9ad0a17c425a)
-      '@hanzo/docs-python': 1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
-      '@hanzo/docs-twoslash': 4.0.0(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f))(@types/react@19.2.7)(react@19.2.3)(typescript@7.0.2)
-      '@hanzo/docs-typescript': 6.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(3d5fe660e449d2e57e9888af1eb44cce))(@types/estree@1.0.8)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(react@19.2.3)(typescript@7.0.2)
-      '@hanzo/docs-ui': 17.0.5(3d5fe660e449d2e57e9888af1eb44cce)
+      '@hanzo/docs-obsidian': 1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
+      '@hanzo/docs-openapi': 11.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
+      '@hanzo/docs-press': 1.0.0(42c65b6057481d7d2278513b198cd705)
+      '@hanzo/docs-python': 1.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
+      '@hanzo/docs-twoslash': 4.0.0(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7))(@types/react@19.2.7)(react@19.2.3)(typescript@5.9.3)
+      '@hanzo/docs-typescript': 6.0.0(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@hanzo/docs-ui@17.0.5(a281781df37a1d9e047a26d7b08ae04f))(@types/estree@1.0.8)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(react@19.2.3)(typescript@5.9.3)
+      '@hanzo/docs-ui': 17.0.5(a281781df37a1d9e047a26d7b08ae04f)
       '@hanzo/mdx-runtime': 1.6.1(@hanzo/docs-core@17.0.1(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.4)(@types/mdast@4.0.4)(@types/react@19.2.7)(lucide-react@0.562.0(react@19.2.3))(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-router@7.18.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)(zod@4.4.3))(@types/react@19.2.7)(react@19.2.3)
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
@@ -6604,7 +6369,6 @@ snapshots:
       - '@types/mdx'
       - '@types/node'
       - '@types/react'
-      - encoding
       - jiti
       - json-schema-typed
       - less
@@ -6614,7 +6378,6 @@ snapshots:
       - next-themes
       - openapi-types
       - prettier
-      - react-hook-form
       - react-native
       - react-native-reanimated
       - react-native-svg
@@ -6653,77 +6416,73 @@ snapshots:
 
   '@hanzo/events@0.2.2': {}
 
-  '@hanzo/font@1.9.2(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))':
+  '@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
-      next: 16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-
-  '@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
-    dependencies:
-      '@hanzogui/accordion': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/adapt': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/alert-dialog': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/avatar': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/button': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/card': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/checkbox': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/collapsible': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/component-helpers': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/context-menu': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/create-menu': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/dialog': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/element': 8.3.5(react@19.2.3)
-      '@hanzogui/elements': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/fake-react-native': 8.3.5
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/font-size': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/form': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-button-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-font-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/group': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/image': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/input': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/label': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/linear-gradient': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/list-item': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/menu': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/popover': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/popper': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/progress': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/radio-group': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/react-native-media-driver': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/scroll-view': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/select': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/separator': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/shapes': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/sheet': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/slider': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/spacer': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/spinner': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/switch': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/tabs': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/telemetry': 8.3.5(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/theme': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/toast': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/toggle-group': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/tooltip': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-debounce': 8.3.5(react@19.2.3)
-      '@hanzogui/use-force-update': 8.3.5(react@19.2.3)
-      '@hanzogui/use-window-dimensions': 8.3.5(react@19.2.3)
-      '@hanzogui/visually-hidden': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/z-index-stack': 8.3.5(react@19.2.3)
+      '@hanzogui/accordion': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/adapt': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/alert-dialog': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/avatar': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/button': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/card': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/checkbox': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/collapsible': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/component-helpers': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/context-menu': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/create-menu': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/dialog': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/element': 8.1.1(react@19.2.3)
+      '@hanzogui/elements': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/fake-react-native': 8.1.1
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/font-size': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/form': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-button-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-font-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/group': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/image': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/input': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/label': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/linear-gradient': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/list-item': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/menu': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/popover': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/popper': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/progress': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/radio-group': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/react-native-media-driver': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/scroll-view': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/select': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/separator': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/shapes': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/sheet': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/slider': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/spacer': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/spinner': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/switch': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/tabs': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/telemetry': 8.1.1(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/theme': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/toast': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/toggle-group': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/tooltip': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-debounce': 8.1.1(react@19.2.3)
+      '@hanzogui/use-force-update': 8.1.1(react@19.2.3)
+      '@hanzogui/use-window-dimensions': 8.1.1(react@19.2.3)
+      '@hanzogui/visually-hidden': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/z-index-stack': 8.1.1(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -6764,14 +6523,13 @@ snapshots:
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       react: 19.2.3
 
-  '@hanzo/ui@8.27.15(338ed3c9ebe519f27d9ef61651af770f)':
+  '@hanzo/ui@8.0.111(e7eb3eda99625f4bbadd1189914dcba7)':
     dependencies:
-      '@hanzo/appearance': 0.2.2(react@19.2.3)
+      '@hanzo/appearance': 0.1.6(react@19.2.3)
       '@hanzo/brand': 1.4.8(react@19.2.3)
-      '@hanzo/data': 1.2.4(@hanzo/gui@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
-      '@hanzo/design': 0.5.24
-      '@hanzo/font': 1.9.2(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))
-      '@hanzo/gui': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzo/data': 1.2.4(@hanzo/gui@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
+      '@hanzo/design': 0.5.27
+      '@hanzo/gui': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
       '@hanzo/logo': 1.0.26(react@19.2.3)
       '@hanzo/products': 0.2.6(@hanzogui/lucide-icons-2@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@hanzogui/animations-css': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
@@ -6779,69 +6537,65 @@ snapshots:
       '@hanzogui/lucide-icons-2': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-svg@15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)
       '@hanzogui/telemetry': 8.3.5(react@19.2.3)
       '@hanzogui/toast': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@icons-pack/react-simple-icons': 13.15.1(react@19.2.3)
+      clsx: 2.1.1
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
-      react-hook-form: 7.85.0(react@19.2.3)
-      react-native-svg: 15.15.5(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      react-native-web: 0.21.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
     optionalDependencies:
+      '@hanzogui/next-theme': 8.1.1(next@16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(react@19.2.3)
       next: 16.1.1(@babel/core@7.29.7)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       next-themes: 0.4.6(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-    transitivePeerDependencies:
-      - encoding
-      - react-native
+      react-native-web: 0.21.2(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
 
-  '@hanzogui/accordion@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/accordion@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/collapsible': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/collection': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-direction': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/collapsible': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/collection': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-direction': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/adapt@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/adapt@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/native': 8.3.5(react@19.2.3)
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/z-index-stack': 8.3.5(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/native': 8.1.1(react@19.2.3)
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/z-index-stack': 8.1.1(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/alert-dialog@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/alert-dialog@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/dialog': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/dismissable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/focus-scope': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/remove-scroll': 8.3.5(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/dialog': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/dismissable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/focus-scope': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/remove-scroll': 8.1.1(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -6870,9 +6624,9 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/animate@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/animate@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -6921,16 +6675,6 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/animations-react-native@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
-    dependencies:
-      '@hanzogui/animation-helpers': 8.3.5
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/use-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      react: 19.2.3
-    transitivePeerDependencies:
-      - react-dom
-
   '@hanzogui/animations-reanimated@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native-reanimated@4.5.3(react-native-worklets@0.11.4(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@hanzogui/animation-helpers': 8.1.1
@@ -6942,94 +6686,94 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/avatar@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/avatar@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/image': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/shapes': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/image': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/shapes': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/button@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/button@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/component-helpers': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/config-default': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/font-size': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-button-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/spacer': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/component-helpers': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/config-default': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/font-size': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-button-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/spacer': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/card@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/card@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/checkbox-headless@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/checkbox-headless@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/label': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-previous': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/label': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-previous': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/checkbox@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/checkbox@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/checkbox-headless': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/component-helpers': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/font-size': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/label': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-previous': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/checkbox-headless': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/component-helpers': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/font-size': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/label': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-previous': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/collapsible@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/collapsible@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7086,14 +6830,14 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/config-default@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/config-default@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/animations-css': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animations-react-native': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/font-zen': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/shorthands': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animations-css': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animations-react-native': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/font-geist': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/shorthands': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
     transitivePeerDependencies:
       - react
       - react-dom
@@ -7127,15 +6871,15 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/context-menu@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/context-menu@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-menu': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/popover': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-callback-ref': 8.3.5(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-menu': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/popover': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-callback-ref': 8.1.1(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7175,27 +6919,27 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/create-menu@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/create-menu@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/animate': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/collection': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/dismissable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/focus-guard': 8.3.5(react@19.2.3)
-      '@hanzogui/focus-scope': 8.3.5(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/image': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/native': 8.3.5(react@19.2.3)
-      '@hanzogui/popover': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/popper': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/remove-scroll': 8.3.5(react@19.2.3)
-      '@hanzogui/roving-focus': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-callback-ref': 8.3.5(react@19.2.3)
-      '@hanzogui/use-direction': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/collection': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/dismissable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/focus-guard': 8.1.1(react@19.2.3)
+      '@hanzogui/focus-scope': 8.1.1(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/image': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/native': 8.1.1(react@19.2.3)
+      '@hanzogui/popover': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/popper': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/remove-scroll': 8.1.1(react@19.2.3)
+      '@hanzogui/roving-focus': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-callback-ref': 8.1.1(react@19.2.3)
+      '@hanzogui/use-direction': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7212,27 +6956,27 @@ snapshots:
 
   '@hanzogui/cubic-bezier-animator@8.3.5': {}
 
-  '@hanzogui/dialog@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/dialog@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/adapt': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/dismissable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/focus-scope': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/remove-scroll': 8.3.5(react@19.2.3)
-      '@hanzogui/sheet': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/z-index-stack': 8.3.5(react@19.2.3)
+      '@hanzogui/adapt': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/dismissable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/focus-scope': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/remove-scroll': 8.1.1(react@19.2.3)
+      '@hanzogui/sheet': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/z-index-stack': 8.1.1(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7257,51 +7001,51 @@ snapshots:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
 
-  '@hanzogui/element@8.3.5(react@19.2.3)':
+  '@hanzogui/element@8.1.1(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
       react: 19.2.3
 
-  '@hanzogui/elements@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/elements@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/fake-react-native@8.3.5': {}
+  '@hanzogui/fake-react-native@8.1.1': {}
 
-  '@hanzogui/floating@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/floating@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@floating-ui/react-dom': 2.1.9(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@floating-ui/react-native': 0.10.10(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-event': 8.3.5(react@19.2.3)
+      '@hanzogui/use-event': 8.1.1(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
       - react-native
 
-  '@hanzogui/focus-guard@8.3.5(react@19.2.3)':
+  '@hanzogui/focus-guard@8.1.1(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/use-event': 8.3.5(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/use-event': 8.1.1(react@19.2.3)
       react: 19.2.3
 
-  '@hanzogui/focus-scope@8.3.5(react@19.2.3)':
+  '@hanzogui/focus-scope@8.1.1(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/start-transition': 8.3.5(react@19.2.3)
-      '@hanzogui/use-async': 8.3.5(react@19.2.3)
-      '@hanzogui/use-event': 8.3.5(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/start-transition': 8.1.1(react@19.2.3)
+      '@hanzogui/use-async': 8.1.1(react@19.2.3)
+      '@hanzogui/use-event': 8.1.1(react@19.2.3)
       react: 19.2.3
 
-  '@hanzogui/focusable@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/focusable@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7327,25 +7071,18 @@ snapshots:
       - react
       - react-dom
 
-  '@hanzogui/font-size@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/font-size@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/font-zen@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/form@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-    transitivePeerDependencies:
-      - react
-      - react-dom
-
-  '@hanzogui/form@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
-    dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7396,15 +7133,15 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/group@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/group@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/spacer': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/spacer': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7429,29 +7166,29 @@ snapshots:
       '@hanzogui/simple-hash': 8.3.5
       react: 19.2.3
 
-  '@hanzogui/image@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/image@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/input@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/input@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/component-helpers': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/element': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/font-size': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-button-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-font-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/component-helpers': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/element': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/font-size': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-button-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-font-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7464,40 +7201,40 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/label@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/label@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-button-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-font-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-button-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-font-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/linear-gradient@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/linear-gradient@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/native': 8.3.5(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/native': 8.1.1(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/list-item@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/list-item@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/component-helpers': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/font-size': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-font-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/component-helpers': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/font-size': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-font-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7511,17 +7248,17 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/menu@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/menu@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-menu': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/popover': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/popper': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/scroll-view': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-menu': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/popover': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/popper': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/scroll-view': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7554,45 +7291,45 @@ snapshots:
 
   '@hanzogui/polyfill-dev@8.3.5': {}
 
-  '@hanzogui/popover@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/popover@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/adapt': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/dismissable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/floating': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/focus-scope': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/popper': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/remove-scroll': 8.3.5(react@19.2.3)
-      '@hanzogui/scroll-view': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/sheet': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/z-index-stack': 8.3.5(react@19.2.3)
+      '@hanzogui/adapt': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/dismissable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/floating': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/focus-scope': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/popper': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/remove-scroll': 8.1.1(react@19.2.3)
+      '@hanzogui/scroll-view': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/sheet': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/z-index-stack': 8.1.1(react@19.2.3)
       react: 19.2.3
       react-freeze: 1.0.4(react@19.2.3)
     transitivePeerDependencies:
       - react-dom
       - react-native
 
-  '@hanzogui/popper@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/popper@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/floating': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/start-transition': 8.3.5(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/floating': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/start-transition': 8.1.1(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7624,50 +7361,50 @@ snapshots:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
 
-  '@hanzogui/progress@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/progress@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/radio-group@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/radio-group@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/label': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/radio-headless': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/roving-focus': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-previous': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/label': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/radio-headless': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/roving-focus': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-previous': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/radio-headless@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/radio-headless@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/label': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-previous': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/label': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-previous': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7694,107 +7431,107 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/remove-scroll@8.3.5(react@19.2.3)':
+  '@hanzogui/remove-scroll@8.1.1(react@19.2.3)':
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/roving-focus@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/roving-focus@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/collection': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-direction': 8.3.5(react@19.2.3)
-      '@hanzogui/use-event': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      react: 19.2.3
-    transitivePeerDependencies:
-      - react-dom
-
-  '@hanzogui/scroll-view@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
-    dependencies:
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/collection': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-direction': 8.1.1(react@19.2.3)
+      '@hanzogui/use-event': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/select@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/scroll-view@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/adapt': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/dismissable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/floating': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/focus-scope': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/list-item': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/native': 8.3.5(react@19.2.3)
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/remove-scroll': 8.3.5(react@19.2.3)
-      '@hanzogui/separator': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/sheet': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/start-transition': 8.3.5(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-debounce': 8.3.5(react@19.2.3)
-      '@hanzogui/use-event': 8.3.5(react@19.2.3)
-      '@hanzogui/use-previous': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/z-index-stack': 8.3.5(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      react: 19.2.3
+    transitivePeerDependencies:
+      - react-dom
+
+  '@hanzogui/select@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+    dependencies:
+      '@hanzogui/adapt': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/dismissable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/floating': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/focus-scope': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/list-item': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/native': 8.1.1(react@19.2.3)
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/remove-scroll': 8.1.1(react@19.2.3)
+      '@hanzogui/separator': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/sheet': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/start-transition': 8.1.1(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-debounce': 8.1.1(react@19.2.3)
+      '@hanzogui/use-event': 8.1.1(react@19.2.3)
+      '@hanzogui/use-previous': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/z-index-stack': 8.1.1(react@19.2.3)
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
     transitivePeerDependencies:
       - react-native
 
-  '@hanzogui/separator@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/separator@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/shapes@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/shapes@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/sheet@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/sheet@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/adapt': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animate-presence': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/animations-react-native': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/native': 8.3.5(react@19.2.3)
-      '@hanzogui/portal': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/remove-scroll': 8.3.5(react@19.2.3)
-      '@hanzogui/scroll-view': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-constant': 8.3.5(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-did-finish-ssr': 8.3.5(react@19.2.3)
-      '@hanzogui/use-keyboard-visible': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/z-index-stack': 8.3.5(react@19.2.3)
+      '@hanzogui/adapt': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animate-presence': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/animations-react-native': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/native': 8.1.1(react@19.2.3)
+      '@hanzogui/portal': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/remove-scroll': 8.1.1(react@19.2.3)
+      '@hanzogui/scroll-view': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-constant': 8.1.1(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-did-finish-ssr': 8.1.1(react@19.2.3)
+      '@hanzogui/use-keyboard-visible': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/z-index-stack': 8.1.1(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7802,13 +7539,6 @@ snapshots:
   '@hanzogui/shorthands@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-    transitivePeerDependencies:
-      - react
-      - react-dom
-
-  '@hanzogui/shorthands@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
-    dependencies:
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
     transitivePeerDependencies:
       - react
       - react-dom
@@ -7825,42 +7555,34 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/sizable-context@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/slider@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-debounce': 8.1.1(react@19.2.3)
+      '@hanzogui/use-direction': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/slider@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/spacer@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-debounce': 8.3.5(react@19.2.3)
-      '@hanzogui/use-direction': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/spacer@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/spinner@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      react: 19.2.3
-    transitivePeerDependencies:
-      - react-dom
-
-  '@hanzogui/spinner@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
-    dependencies:
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -7891,54 +7613,60 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/switch-headless@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/switch-headless@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/label': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-previous': 8.3.5(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/label': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-previous': 8.1.1(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/switch@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/switch@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/label': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/switch-headless': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-previous': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/label': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/switch-headless': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-previous': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/tabs@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/tabs@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/element': 8.3.5(react@19.2.3)
-      '@hanzogui/get-button-sized': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/group': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/roving-focus': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/sizable-context': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-direction': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/element': 8.1.1(react@19.2.3)
+      '@hanzogui/get-button-sized': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/group': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/roving-focus': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/sizable-context': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-direction': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
+
+  '@hanzogui/telemetry@8.1.1(react@19.2.3)':
+    dependencies:
+      '@hanzo/event': 0.3.41(react@19.2.3)
+      '@hanzo/observe': 0.1.11(react@19.2.3)
+      react: 19.2.3
 
   '@hanzogui/telemetry@8.1.3(react@19.2.3)':
     dependencies:
@@ -7979,11 +7707,11 @@ snapshots:
       - react
       - react-dom
 
-  '@hanzogui/theme@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/theme@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/start-transition': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/start-transition': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -8049,40 +7777,40 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/toggle-group@8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/toggle-group@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/component-helpers': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/focusable': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/font-size': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/roving-focus': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/sizable-context': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/use-direction': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/component-helpers': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/focusable': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/font-size': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/roving-focus': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/sizable-context': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/use-direction': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/tooltip@8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
+  '@hanzogui/tooltip@8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)':
     dependencies:
-      '@hanzogui/compose-refs': 8.3.5(react@19.2.3)
-      '@hanzogui/core': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/create-context': 8.3.5(react@19.2.3)
-      '@hanzogui/floating': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/get-token': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/helpers': 8.3.5(react@19.2.3)
-      '@hanzogui/polyfill-dev': 8.3.5
-      '@hanzogui/popover': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/popper': 8.3.5(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
-      '@hanzogui/stacks': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/text': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
-      '@hanzogui/use-controllable-state': 8.3.5(react@19.2.3)
-      '@hanzogui/web': 8.3.5(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/compose-refs': 8.1.1(react@19.2.3)
+      '@hanzogui/core': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/create-context': 8.1.1(react@19.2.3)
+      '@hanzogui/floating': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/get-token': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/helpers': 8.1.1(react@19.2.3)
+      '@hanzogui/polyfill-dev': 8.1.1
+      '@hanzogui/popover': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/popper': 8.1.1(react-dom@19.2.3(react@19.2.3))(react-native@0.87.0(@babel/core@7.29.7)(@react-native/metro-config@0.87.0(@babel/core@7.29.7))(@types/react@19.2.7)(react@19.2.3))(react@19.2.3)
+      '@hanzogui/stacks': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/text': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@hanzogui/use-controllable-state': 8.1.1(react@19.2.3)
+      '@hanzogui/web': 8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react: 19.2.3
     transitivePeerDependencies:
       - react-dom
@@ -8092,7 +7820,7 @@ snapshots:
 
   '@hanzogui/types@8.3.5': {}
 
-  '@hanzogui/use-async@8.3.5(react@19.2.3)':
+  '@hanzogui/use-async@8.1.1(react@19.2.3)':
     dependencies:
       react: 19.2.3
 
@@ -8124,7 +7852,7 @@ snapshots:
       '@hanzogui/use-event': 8.3.5(react@19.2.3)
       react: 19.2.3
 
-  '@hanzogui/use-debounce@8.3.5(react@19.2.3)':
+  '@hanzogui/use-debounce@8.1.1(react@19.2.3)':
     dependencies:
       react: 19.2.3
 
@@ -8136,7 +7864,7 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/use-direction@8.3.5(react@19.2.3)':
+  '@hanzogui/use-direction@8.1.1(react@19.2.3)':
     dependencies:
       react: 19.2.3
 
@@ -8178,7 +7906,7 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/use-keyboard-visible@8.3.5(react@19.2.3)':
+  '@hanzogui/use-keyboard-visible@8.1.1(react@19.2.3)':
     dependencies:
       react: 19.2.3
 
@@ -8196,13 +7924,13 @@ snapshots:
     transitivePeerDependencies:
       - react-dom
 
-  '@hanzogui/use-previous@8.3.5(react@19.2.3)':
+  '@hanzogui/use-previous@8.1.1(react@19.2.3)':
     dependencies:
       react: 19.2.3
 
-  '@hanzogui/use-window-dimensions@8.3.5(react@19.2.3)':
+  '@hanzogui/use-window-dimensions@8.1.1(react@19.2.3)':
     dependencies:
-      '@hanzogui/constants': 8.3.5(react@19.2.3)
+      '@hanzogui/constants': 8.1.1(react@19.2.3)
       react: 19.2.3
 
   '@hanzogui/visually-hidden@8.1.1(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
@@ -8256,10 +7984,6 @@ snapshots:
       react: 19.2.3
 
   '@hanzogui/z-index-stack@8.3.5(react@19.2.3)':
-    dependencies:
-      react: 19.2.3
-
-  '@icons-pack/react-simple-icons@13.15.1(react@19.2.3)':
     dependencies:
       react: 19.2.3
 
@@ -8976,12 +8700,12 @@ snapshots:
       '@shikijs/core': 3.23.0
       '@shikijs/types': 3.23.0
 
-  '@shikijs/twoslash@3.23.0(typescript@7.0.2)':
+  '@shikijs/twoslash@3.23.0(typescript@5.9.3)':
     dependencies:
       '@shikijs/core': 3.23.0
       '@shikijs/types': 3.23.0
-      twoslash: 0.3.6(typescript@7.0.2)
-      typescript: 7.0.2
+      twoslash: 0.3.6(typescript@5.9.3)
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -9097,70 +8821,10 @@ snapshots:
     dependencies:
       '@types/yargs-parser': 21.0.3
 
-  '@typescript/typescript-aix-ppc64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-darwin-arm64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-darwin-x64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-freebsd-arm64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-freebsd-x64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-arm64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-arm@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-loong64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-mips64el@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-ppc64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-riscv64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-s390x@7.0.2':
-    optional: true
-
-  '@typescript/typescript-linux-x64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-netbsd-arm64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-netbsd-x64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-openbsd-arm64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-openbsd-x64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-sunos-x64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-win32-arm64@7.0.2':
-    optional: true
-
-  '@typescript/typescript-win32-x64@7.0.2':
-    optional: true
-
-  '@typescript/vfs@1.6.2(typescript@7.0.2)':
+  '@typescript/vfs@1.6.2(typescript@5.9.3)':
     dependencies:
       debug: 4.4.3
-      typescript: 7.0.2
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
@@ -9370,6 +9034,8 @@ snapshots:
       strip-ansi: 6.0.1
       wrap-ansi: 7.0.0
 
+  clsx@2.1.1: {}
+
   code-block-writer@13.0.3: {}
 
   collapse-white-space@2.1.0: {}
@@ -9498,8 +9164,6 @@ snapshots:
   encodeurl@2.0.0: {}
 
   entities@4.5.0: {}
-
-  entities@6.0.1: {}
 
   error-stack-parser@2.1.4:
     dependencies:
@@ -9770,37 +9434,6 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hast-util-from-parse5@8.0.3:
-    dependencies:
-      '@types/hast': 3.0.4
-      '@types/unist': 3.0.3
-      devlop: 1.1.0
-      hastscript: 9.0.1
-      property-information: 7.1.0
-      vfile: 6.0.3
-      vfile-location: 5.0.3
-      web-namespaces: 2.0.1
-
-  hast-util-parse-selector@4.0.0:
-    dependencies:
-      '@types/hast': 3.0.4
-
-  hast-util-raw@9.1.0:
-    dependencies:
-      '@types/hast': 3.0.4
-      '@types/unist': 3.0.3
-      '@ungap/structured-clone': 1.3.0
-      hast-util-from-parse5: 8.0.3
-      hast-util-to-parse5: 8.0.1
-      html-void-elements: 3.0.0
-      mdast-util-to-hast: 13.2.1
-      parse5: 7.3.0
-      unist-util-position: 5.0.0
-      unist-util-visit: 5.1.0
-      vfile: 6.0.3
-      web-namespaces: 2.0.1
-      zwitch: 2.0.4
-
   hast-util-to-estree@3.1.3:
     dependencies:
       '@types/estree': 1.0.8
@@ -9856,16 +9489,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hast-util-to-parse5@8.0.1:
-    dependencies:
-      '@types/hast': 3.0.4
-      comma-separated-tokens: 2.0.3
-      devlop: 1.1.0
-      property-information: 7.1.0
-      space-separated-tokens: 2.0.2
-      web-namespaces: 2.0.1
-      zwitch: 2.0.4
-
   hast-util-to-string@3.0.1:
     dependencies:
       '@types/hast': 3.0.4
@@ -9873,14 +9496,6 @@ snapshots:
   hast-util-whitespace@3.0.0:
     dependencies:
       '@types/hast': 3.0.4
-
-  hastscript@9.0.1:
-    dependencies:
-      '@types/hast': 3.0.4
-      comma-separated-tokens: 2.0.3
-      hast-util-parse-selector: 4.0.0
-      property-information: 7.1.0
-      space-separated-tokens: 2.0.2
 
   hermes-compiler@250829098.0.16: {}
 
@@ -10993,10 +10608,6 @@ snapshots:
       is-decimal: 2.0.1
       is-hexadecimal: 2.0.1
 
-  parse5@7.3.0:
-    dependencies:
-      entities: 6.0.1
-
   parseurl@1.3.3: {}
 
   path-browserify@1.0.1: {}
@@ -11270,12 +10881,6 @@ snapshots:
   regjsparser@0.13.2:
     dependencies:
       jsesc: 3.1.0
-
-  rehype-raw@7.0.0:
-    dependencies:
-      '@types/hast': 3.0.4
-      hast-util-raw: 9.1.0
-      vfile: 6.0.3
 
   rehype-recma@1.0.0:
     dependencies:
@@ -11657,38 +11262,17 @@ snapshots:
 
   twoslash-protocol@0.3.6: {}
 
-  twoslash@0.3.6(typescript@7.0.2):
+  twoslash@0.3.6(typescript@5.9.3):
     dependencies:
-      '@typescript/vfs': 1.6.2(typescript@7.0.2)
+      '@typescript/vfs': 1.6.2(typescript@5.9.3)
       twoslash-protocol: 0.3.6
-      typescript: 7.0.2
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
   type-fest@0.7.1: {}
 
-  typescript@7.0.2:
-    optionalDependencies:
-      '@typescript/typescript-aix-ppc64': 7.0.2
-      '@typescript/typescript-darwin-arm64': 7.0.2
-      '@typescript/typescript-darwin-x64': 7.0.2
-      '@typescript/typescript-freebsd-arm64': 7.0.2
-      '@typescript/typescript-freebsd-x64': 7.0.2
-      '@typescript/typescript-linux-arm': 7.0.2
-      '@typescript/typescript-linux-arm64': 7.0.2
-      '@typescript/typescript-linux-loong64': 7.0.2
-      '@typescript/typescript-linux-mips64el': 7.0.2
-      '@typescript/typescript-linux-ppc64': 7.0.2
-      '@typescript/typescript-linux-riscv64': 7.0.2
-      '@typescript/typescript-linux-s390x': 7.0.2
-      '@typescript/typescript-linux-x64': 7.0.2
-      '@typescript/typescript-netbsd-arm64': 7.0.2
-      '@typescript/typescript-netbsd-x64': 7.0.2
-      '@typescript/typescript-openbsd-arm64': 7.0.2
-      '@typescript/typescript-openbsd-x64': 7.0.2
-      '@typescript/typescript-sunos-x64': 7.0.2
-      '@typescript/typescript-win32-arm64': 7.0.2
-      '@typescript/typescript-win32-x64': 7.0.2
+  typescript@5.9.3: {}
 
   ua-parser-js@1.0.41: {}
 
@@ -11765,11 +11349,6 @@ snapshots:
 
   uuid@9.0.1: {}
 
-  vfile-location@5.0.3:
-    dependencies:
-      '@types/unist': 3.0.3
-      vfile: 6.0.3
-
   vfile-message@4.0.3:
     dependencies:
       '@types/unist': 3.0.3
@@ -11782,12 +11361,12 @@ snapshots:
 
   vite@7.3.6(@types/node@24.10.4)(jiti@2.6.1)(lightningcss@1.30.2)(terser@5.50.0)(yaml@2.8.2):
     dependencies:
-      esbuild: 0.27.7
-      fdir: 6.5.0(picomatch@4.0.3)
-      picomatch: 4.0.3
+      esbuild: 0.28.2
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
       postcss: 8.5.6
       rollup: 4.54.0
-      tinyglobby: 0.2.15
+      tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 24.10.4
       fsevents: 2.3.3
@@ -11805,8 +11384,6 @@ snapshots:
   walker@1.0.8:
     dependencies:
       makeerror: 1.0.12
-
-  web-namespaces@2.0.1: {}
 
   webidl-conversions@3.0.1: {}
 
